@@ -3,7 +3,7 @@ Methodology
 
 ## Flexible Scrum
 
-After working with Scrum on a previous project, we decided to employ a more flexible Scrum(https://matthijsz.medium.com/alternatives-to-endless-scrum-6d2310a86bde) methodology as a similar alternative.
+After working with Scrum on a previous project, we decided to employ a more flexible [Scrum](https://matthijsz.medium.com/alternatives-to-endless-scrum-6d2310a86bde) methodology as a similar alternative.
 
 This flexible methodology is very similar to the original Scrum methodology but with some caveats. It allows for fewer daily Scrum meetings. We found that the daily scrums required in the original Scrum Methodology were not condusive to our study schedules. Meeting everyday when another project or test was due, often ended up in meaningless meetings where nothing was achieved. The more flexible Scrum approach will allow us to meet once every 2 or so days. Given the pace of our previous project we expect to meet around 3-4 times a week. 
 
