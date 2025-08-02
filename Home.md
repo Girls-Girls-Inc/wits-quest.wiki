@@ -1,4 +1,4 @@
-![floral header_ ♡](https://github.com/user-attachments/assets/91230384-183d-4c8e-9947-73ac6a40d2e1)
+![purple pink aesthetic header twitter](https://github.com/user-attachments/assets/5095f8e2-f21e-4dab-9bd1-1bbdba645bbe)
 
 # Girls' Girls Inc. Documentation
 
