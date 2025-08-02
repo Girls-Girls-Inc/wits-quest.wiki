@@ -6,6 +6,8 @@ After working with Scrum on a previous project, we decided to employ a more flex
 
 This flexible methodology is very similar to the original Scrum methodology but with some caveats. It allows for fewer daily Scrum meetings. We found that the daily scrums required in the original Scrum Methodology were not condusive to our study schedules. Meeting everyday when another project or test was due, often ended up in meaningless meetings where nothing was achieved. The more flexible Scrum approach will allow us to meet once every 2 or so days. Given the pace of our previous project we expect to meet around 3-4 times a week. 
 
+In my personal experience interning at a Software Company, I have found that this methodology of Non Stand-Up days was employed depending on the Project Manager's judgement.
+
 With tools like Github Projects we have found the daily standups become somewhat unneccessary. Any small tasks we may have completed on a Non Stand-up day will be reflected on Github Projects. I found this was a generally recognised trend, with some companies opting for management tools over daily scrums. [It’s Time to Kill the Daily Stand-Up Meeting](https://builtin.com/articles/replace-daily-stand-ups)
 
 The flexible Scrum Methodology will still employ Sprint planning, Sprint Review, and Sprint Retrospective.
