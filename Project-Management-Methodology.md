@@ -1,0 +1,23 @@
+# Project Management
+Methodology
+
+## Flexible Scrum
+
+After working with Scrum on a previous project, we decided to employ a more flexible Scrum(https://matthijsz.medium.com/alternatives-to-endless-scrum-6d2310a86bde) methodology as a similar alternative.
+
+This flexible methodology is very similar to the original Scrum methodology but with some caveats. It allows for fewer daily Scrum meetings. We found that the daily scrums required in the original Scrum Methodology were not condusive to our study schedules. Meeting everyday when another project or test was due, often ended up in meaningless meetings where nothing was achieved. The more flexible Scrum approach will allow us to meet once every 2 or so days. Given the pace of our previous project we expect to meet around 3-4 times a week. 
+
+With tools like Github Actions we have found the daily standups to become somewhat unneccessary. Any small tasks we may have completed on a Non Stand-up day will be reflected on Github Actions. I found this was a generally recognised trend in the Software Development space, with some companies opting for management tools over daily scrums. [It’s Time to Kill the Daily Stand-Up Meeting](https://builtin.com/articles/replace-daily-stand-ups)
+
+The flexible Scrum Methodology will still employ Sprint planning, Sprint Review, and Sprint Retrospective.
+
+* Sprint Planning: At the beginning of each Sprint we will plan the user stories we intend on completing, move tasks into the backlog, and set up when we intend to do our standup meetings.
+
+* Sprint Review: During Sprint Review we will meet with our client (our tutor) to show them our work and discuss any changes they'd like to make.
+
+* Sprint Retrospective: We will continue to employ the Sprint Retrospective as we found it allowed us to discuss any frustrations or issues that team members encountered throughout the Sprint.
+
+
+
+
+
