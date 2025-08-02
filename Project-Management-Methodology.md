@@ -8,7 +8,7 @@ This flexible methodology is very similar to the original Scrum methodology but 
 
 In my personal experience interning at a Software Company, I have found that this methodology of Non Stand-Up days was employed depending on the Project Manager's judgement.
 
-With tools like Github Projects we have found the daily standups become somewhat unneccessary. Any small tasks we may have completed on a Non Stand-up day will be reflected on Github Projects. I found this was a generally recognised trend, with some companies like [37Signals](https://37signals.com/podcast/how-we-work-fewer-meetings-more-check-ins/), [Buffer](https://buffer.com/resources/asynchronous-meetings/), [Zapier](https://geekbot.com/blog/how-to-save-time-on-daily-standup-meetings-zapier-story/) opting for management tools over daily scrums. [It’s Time to Kill the Daily Stand-Up Meeting](https://builtin.com/articles/replace-daily-stand-ups)
+With tools like Github Projects we have found the daily standups become somewhat unneccessary. Any small tasks we may have completed on a Non Stand-up day will be reflected on Github Projects. I found this was a generally recognised trend, with some companies like [37Signals](https://37signals.com/podcast/how-we-work-fewer-meetings-more-check-ins/), [Buffer](https://buffer.com/resources/asynchronous-meetings/), and [Zapier](https://geekbot.com/blog/how-to-save-time-on-daily-standup-meetings-zapier-story/) opting for management tools over daily scrums. [It’s Time to Kill the Daily Stand-Up Meeting](https://builtin.com/articles/replace-daily-stand-ups)
 
 The flexible Scrum Methodology will still employ Sprint planning, Sprint Review, and Sprint Retrospective.
 
