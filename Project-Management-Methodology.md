@@ -1,5 +1,4 @@
-# Project Management
-Methodology
+# Project Management Methodology
 
 ## Flexible Scrum
 
