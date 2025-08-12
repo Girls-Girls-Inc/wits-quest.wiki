@@ -17,8 +17,13 @@
 
 ## **Authentication:** Supabase Auth
 
-We chose Supabase Auth because it offers a simple yet powerful authentication system that integrates seamlessly with our database. Supabase Auth provides a wide range of authentication methods, including email/password login, OAuth integrations with third-party providers like Google, Facebook, LinkedIn, and others. This flexibility makes it easy for us to build our app and allow users to log in using their preferred method. Also, Supabase Auth supports features such as multi-factor authentication (MFA) and user session management, ensuring secure and efficient authentication processes. The built-in authentication system integrates directly with Supabase's PostgreSQL database, which helps us manage user data securely and allows us to build a cohesive backend structure with minimal setup.
+* We chose Supabase Auth because it offers a simple yet powerful authentication system that integrates seamlessly with our database. Supabase Auth provides a wide range of authentication methods, including email/password login, OAuth integrations with third-party providers like Google, Facebook, LinkedIn, and others. This flexibility makes it easy for us to build our app and allow users to log in using their preferred method. Also, Supabase Auth supports features such as multi-factor authentication (MFA) and user session management, ensuring secure and efficient authentication processes. The built-in authentication system integrates directly with Supabase's PostgreSQL database, which helps us manage user data securely and allows us to build a cohesive backend structure with minimal setup.
 
 
 ## **DevOps:** Azure DevOps Pipelines, GitHub Actions
+
+We chose Azure DevOps Pipelines because of its strong integration with the Azure ecosystem, which aligns well with our deployment strategy. It provides a full-featured platform to automate our build, test, and deployment processes across multiple environments, enabling reliable delivery. The ability to connect seamlessly with other Azure services ensures our infrastructure remains flexible and future-proof.
+
+At the same time, GitHub Actions complements this by providing easy, integrated CI/CD workflows directly within our GitHub repositories. Its automation capabilities help us efficiently run tests, builds, and deployments while offering clear visibility into deployment status and errors. Having used GitHub Actions, we value its flexibility and ease of error tracking. Together, these tools enhance our productivity by streamlining deployment and improving monitoring throughout the software lifecycle.
+
 ## **Deployment:** Azure App Service
