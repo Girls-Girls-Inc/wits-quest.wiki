@@ -18,6 +18,11 @@ The flexible Scrum Methodology will still employ Sprint planning, Sprint Review,
 
 * Sprint Retrospective: We will continue to employ the Sprint Retrospective as we found it allowed us to discuss any frustrations or issues that team members encountered throughout the Sprint.
 
+## Sprint 1
+
+### Stakeholder Interaction
+![email of meeting agreement](<img width="947" height="702" alt="image" src="https://github.com/user-attachments/assets/2cde86f2-2d09-424a-8c4a-405585789c3e" />)
+
 
 
 
