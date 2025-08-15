@@ -1,6 +1,6 @@
 # Technology Stack
 
-## **Frontend:** React.js, Tailwind CSS
+## **Frontend:** React.js, Chakra UI
 
 * We chose React because it enables the efficient creation of dynamic and reusable UI components, simplifying the development process. With its component-based architecture, React allows us to build a maintainable and scalable Web app. We also have prior experience with React, making it a practical choice.
 
@@ -22,8 +22,12 @@
 
 ## **DevOps:** Azure DevOps Pipelines, GitHub Actions
 
-We chose Azure DevOps Pipelines because of its strong integration with the Azure ecosystem, which aligns well with our deployment strategy. It provides a full-featured platform to automate our build, test, and deployment processes across multiple environments, enabling reliable delivery. The ability to connect seamlessly with other Azure services ensures our infrastructure remains flexible and future-proof.
+* We chose Azure DevOps Pipelines because of its strong integration with the Azure ecosystem, which aligns well with our deployment strategy. It provides a full-featured platform to automate our build, test, and deployment processes across multiple environments, enabling reliable delivery. The ability to connect seamlessly with other Azure services ensures our infrastructure remains flexible and future-proof.
 
-At the same time, GitHub Actions complements this by providing easy, integrated CI/CD workflows directly within our GitHub repositories. Its automation capabilities help us efficiently run tests, builds, and deployments while offering clear visibility into deployment status and errors. Having used GitHub Actions, we value its flexibility and ease of error tracking. Together, these tools enhance our productivity by streamlining deployment and improving monitoring throughout the software lifecycle.
+* At the same time, GitHub Actions complements this by providing easy, integrated CI/CD workflows directly within our GitHub repositories. Its automation capabilities help us efficiently run tests, builds, and deployments while offering clear visibility into deployment status and errors. Having used GitHub Actions, we value its flexibility and ease of error tracking. Together, these tools enhance our productivity by streamlining deployment and improving monitoring throughout the software lifecycle.
 
 ## **Deployment:** Azure App Service
+
+* We use Azure App Service to host our React application because it’s a fully managed platform that removes server maintenance while giving us predictable deployments. It supports Linux or Windows plans with Node.js LTS, so our React build artifacts run smoothly using built-in Oryx builds or container images. Configuration is straightforward with per-environment app settings. This keeps our infrastructure simple while remaining flexible as requirements evolve.
+
+* Operationally, App Service gives us the reliability features we need: staging slots for zero-downtime and instant rollbacks. And because App Service connects natively to Azure DevOps Pipelines and GitHub Actions, our CI/CD pushes land as consistent, auditable releases.
