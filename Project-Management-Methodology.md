@@ -21,8 +21,7 @@ The flexible Scrum Methodology will still employ Sprint planning, Sprint Review,
 ## Sprint 1
 
 ### Stakeholder Interaction
-![email of meeting agreement](<img width="947" height="702" alt="image" src="https://github.com/user-attachments/assets/2cde86f2-2d09-424a-8c4a-405585789c3e" />)
-
+<img width="947" height="702" alt="image" src="https://github.com/user-attachments/assets/957f4e11-cbbd-43cb-a1e4-e40a36835959" />
 
 
 
