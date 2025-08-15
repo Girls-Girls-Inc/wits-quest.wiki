@@ -33,7 +33,7 @@ Scrum Leader: Lily
 
 ### Summary of Daily Sprints:
 
-* Scrum 1 — 7 Aug
+**Scrum 1 — 7 Aug**
 
 Clare: Linter configured and running; next up: enable PR checks/workflow.
 
@@ -45,7 +45,7 @@ Sephora: Azure environment set up with first deployment; plans to create DB tabl
 
 Jedidiah (JD): Leaderboard logic implemented (Duolingo-style: streaks/points; penalties for wrong location/pinging/abandoning mid-quest); will set up testing.
 
-* Scrum 2 — 9 Aug
+**Scrum 2 — 9 Aug**
 
 Clare: Linter configured; PR workflow set up.
 
@@ -59,7 +59,7 @@ Jedidiah (JD): Leaderboard logic (Duolingo-style: streaks/points; penalties for 
 
 Team: Move user stories to GitHub Projects/Actions; CI set for Monday.
 
-* Scrum 3 — 11 Aug
+**Scrum 3 — 11 Aug**
 
 Kayisha: Tackling mobile UI; targets: User Requirements; Design & Development Plan.
 
@@ -71,11 +71,11 @@ Sephora: Tables + profile editing; new auth table & migrate users; Git Methodolo
 
 Clare: Most Wiki/Tech-Stack documentation completed.
 
-* Scrum 4 — 13 Aug
+**Scrum 4 — 13 Aug**
 
 UI/Assets: Switched assets to Jozy context; added gradient buttons.
 
-* Scrum 5 — 15 Aug
+**Scrum 5 — 15 Aug**
 
 JD: Backend work in progress; drafting D&D Plan.
 
