@@ -4,7 +4,8 @@
 
 * We chose React because it enables the efficient creation of dynamic and reusable UI components, simplifying the development process. With its component-based architecture, React allows us to build a maintainable and scalable Web app. We also have prior experience with React, making it a practical choice.
 
-* Tailwind CSS, a utility-first CSS framework, complements React by allowing us to quickly design custom, responsive layouts without having to write extensive custom CSS. The combination of React and Tailwind CSS is widely used in the development community, making it easy to find resources, documentation, and solutions to common issues. This pairing enhances the overall development experience by providing flexibility, maintainability, and ease of customization.is widely used, making it easy to find documentation online.
+* We selected Chakra UI after working extensively with Tailwind; Chakra proved leaner and faster for our workflow. It offers accessible, production-ready components (e.g., Modal, Menu, Tabs) with a simple, composable prop API, and style props. A centralized theme and design tokens ensure visual consistency with minimal custom CSS, while TypeScript support and tree-shaking keep the bundle tidy. Strong docs and community make it easy to solve issues quickly and create polished interfaces.
+
 ## **Backend:** Node.js, Express.js
 
 * We chose Node.js because of its asynchronous nature, which ensures fast execution and low latency. Additionally, Node.js has a large ecosystem of libraries and tools, further speeding up development. 
