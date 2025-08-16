@@ -25,10 +25,34 @@ Alternatively, you can use the SQL editor with the following [commands](https://
     - With supabase-js
 <img width="767" height="371" alt="image" src="https://github.com/user-attachments/assets/862dd9ff-af8c-474d-afb6-76df0ce43077" />  
 
-Use this to create your `.env` file in [How to create a Development Site](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Development-Guide/_edit#how-to-create-a-development-site).
+Use this to create your `.env` file in [How to create a Development API](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Development-Guide/_edit#how-to-create-a-development-api) and [How to create a Development Site](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Development-Guide/_edit#how-to-create-a-development-site).
 
 
 ## How to create a Development API
+Create a `.env` file in the `backend/` directory:
+```
+SUPABASE_URL=<your Supabase URL>
+SUPABASE_SERVICE_ROLE_KEY=<your Supabase Anonymous Key>
+```
+
+Your folder structure should look like this.
+```
+wits-quest/
+├── app.js
+├── backend
+    └── .env
+├── eslint.config.mjs
+├── frontend
+├── node_modules
+├── package-lock.json
+├── package.json
+└── src
+```
+
+The following command should launch the API Server for you:
+```
+npm run serve
+```
 
 ## How to create a Development Site
 ### Prerequisites
