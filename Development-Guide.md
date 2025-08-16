@@ -11,9 +11,9 @@ Create a [Supabase account](https://supabase.com/).
 <img width="571" height="128" alt="image" src="https://github.com/user-attachments/assets/df7f72b1-ca59-4ed4-ab57-92a9b7776aa1" />
   
 3. Go to Table Editor and create the following tables in your database:
-<img width="155" height="357" alt="image" src="https://github.com/user-attachments/assets/ac2738c2-9dc5-4c78-97d1-aec586c1a2ed" />
-<img width="1462" height="667" alt="supabase-schema-pnqidfbfwiwsieysgowz (1)" src="https://github.com/user-attachments/assets/29ee1d01-080b-486d-90dc-4e16a66a00b9" />
   
+![supabase-schema-pnqidfbfwiwsieysgowz](https://github.com/user-attachments/assets/5b83091c-fb1c-4192-b1c2-525828c15206)
+
 
 Alternatively, you can use the SQL editor with the following [commands](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Database-SQL-Commands):
 
