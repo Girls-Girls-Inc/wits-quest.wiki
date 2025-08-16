@@ -1,8 +1,7 @@
-# Development Guide
 ## How to Create a Development Database
 
 ### Prerequisites
-Create a Supabase account: https://supabase.com/
+Create a [Supabase account](https://supabase.com/).
 
 ### Creating a Project
 1. Create a new project in Supabase:
@@ -11,12 +10,17 @@ Create a Supabase account: https://supabase.com/
 2. Select Connect to get your Supabase credentials:
 <img width="571" height="128" alt="image" src="https://github.com/user-attachments/assets/df7f72b1-ca59-4ed4-ab57-92a9b7776aa1" />
 
-3. Select App Frameworks with the following selected:
+3. Create the following tables in your database:
+<img width="155" height="357" alt="image" src="https://github.com/user-attachments/assets/ac2738c2-9dc5-4c78-97d1-aec586c1a2ed" />
+![database_struc.drawio (1).png](attachment:6f9d7271-2de4-40e9-b436-907ef7ff9575:database_struc.drawio_(1).png)
+
+4. Select App Frameworks with the following selected:
     - Framework: React
     - Using: Vite
     - With supabase-js
-<img width="767" height="371" alt="image" src="https://github.com/user-attachments/assets/862dd9ff-af8c-474d-afb6-76df0ce43077" />
-Use this to create your `.env` file in 
+<img width="767" height="371" alt="image" src="https://github.com/user-attachments/assets/862dd9ff-af8c-474d-afb6-76df0ce43077" />  
+
+Use this to create your `.env` file in [How to create a Development Site](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Development-Guide/_edit#how-to-create-a-development-site).
 
 
 ## How to create a Development API
