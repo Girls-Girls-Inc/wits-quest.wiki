@@ -15,11 +15,9 @@ Create a [Supabase account](https://supabase.com/).
 <img width="1462" height="667" alt="supabase-schema-pnqidfbfwiwsieysgowz (1)" src="https://github.com/user-attachments/assets/29ee1d01-080b-486d-90dc-4e16a66a00b9" />
   
 
-Alternatively, you can use the SQL editor with the following commands:
+Alternatively, you can use the SQL editor with the following [commands](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Database-SQL-Commands):
 
 <img width="155" height="383" alt="image" src="https://github.com/user-attachments/assets/3f7aca1b-e50f-4d45-b8cb-b98d24ee3527" />
-
-SQL commands.
   
 4. Select App Frameworks with the following selected:
     - Framework: React
