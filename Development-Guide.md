@@ -6,14 +6,21 @@ Create a [Supabase account](https://supabase.com/).
 ### Creating a Project
 1. Create a new project in Supabase:
 <img width="367" height="238" alt="image" src="https://github.com/user-attachments/assets/6cbfb822-5c4d-4309-b717-60caf402f55c" />
-
+  
 2. Select Connect to get your Supabase credentials:
 <img width="571" height="128" alt="image" src="https://github.com/user-attachments/assets/df7f72b1-ca59-4ed4-ab57-92a9b7776aa1" />
-
-3. Create the following tables in your database:
+  
+3. Go to Table Editor and create the following tables in your database:
 <img width="155" height="357" alt="image" src="https://github.com/user-attachments/assets/ac2738c2-9dc5-4c78-97d1-aec586c1a2ed" />
-![database_struc.drawio (1).png](attachment:6f9d7271-2de4-40e9-b436-907ef7ff9575:database_struc.drawio_(1).png)
+<img width="1462" height="667" alt="supabase-schema-pnqidfbfwiwsieysgowz (1)" src="https://github.com/user-attachments/assets/29ee1d01-080b-486d-90dc-4e16a66a00b9" />
+  
 
+Alternatively, you can use the SQL editor with the following commands:
+
+<img width="155" height="383" alt="image" src="https://github.com/user-attachments/assets/3f7aca1b-e50f-4d45-b8cb-b98d24ee3527" />
+
+SQL commands.
+  
 4. Select App Frameworks with the following selected:
     - Framework: React
     - Using: Vite
