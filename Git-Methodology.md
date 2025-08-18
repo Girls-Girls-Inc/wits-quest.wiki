@@ -1,6 +1,6 @@
 ## Overview
 - **Conventional Commits** for clear, consistent commit history.  
-- **Branch hierarchy** with feature → development → release → main → production.  
+- **Branch hierarchy** with feature → dev → release → main → production.  
 - **Pull Requests** reviewed by 2 members, one approval required.  
 - **Versioning per sprint** for structured releases.
 
@@ -39,13 +39,13 @@ At the start, we planned to have multiple feature branches that would be merged 
 
 ### Updated Workflow
 - *feature/***name*** → individual branches for specific tasks or features
-- **development** → where completed features are merged first for integration testing
+- **dev** → where completed features are merged first for integration testing
 - **release** → a stable branch that collects tested features before deployment
 - **main** → the latest stable version of the project, used as a base for production
 - **production** → live production-ready branch
 
 **Flow:**  
-`feature → development → release → main → production`
+`feature → dev → release → main → production`
 
 ### Pull Request Process
 - All merges are done via **Pull Requests (PRs)**.
