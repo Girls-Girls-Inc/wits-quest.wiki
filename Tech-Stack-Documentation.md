@@ -32,3 +32,13 @@
 * We use Azure App Service to host our React application because it’s a fully managed platform that removes server maintenance while giving us predictable deployments. It supports Linux or Windows plans with Node.js LTS, so our React build artifacts run smoothly using built-in Oryx builds or container images. Configuration is straightforward with per-environment app settings. This keeps our infrastructure simple while remaining flexible as requirements evolve.
 
 * Operationally, App Service gives us the reliability features we need: staging slots for zero-downtime and instant rollbacks. And because App Service connects natively to Azure DevOps Pipelines and GitHub Actions, our CI/CD pushes land as consistent, auditable releases.
+
+## **Testing:** Jest, Babel, Codecov
+
+* We chose Jest as our testing framework because it is lightweight, fast, and works well with JavaScript projects. We also chose it, due to our familiarity with it, having used it last semester. Jest's built-in features (mocking, snapshot testing, and coverage reports) make it well-suited for frontend/backend testing. Unit tests are easy to write, and integration tests for Supabase APIs ensure project stability.
+
+* We chose Babel (via babel-jest) since our project uses JSX. It helps us transform our code into a format Jest can execute. This ensures that there is full compatibility across our React frontend and Node.js backend. 
+
+* We use Codecov for coverage reporting. A Codecov badge with our live testing percentage is also embedded on our README.md. Codecov integrates directly with our DevOps, automatically generating detailed coverage reports on each pull request. It helps us identify untested areas of the codebase, and ensure quality is maintained before merging changes.
+
+* For React components, we also use React Testing Library with Jest, which emphasizes testing through user interactions and accessibility queries rather than implementation details.
