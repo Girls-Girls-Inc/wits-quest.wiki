@@ -10,6 +10,8 @@ A location-based game featuring quests centred on landmarks at the Wits Universi
 
 * [Git Methodology](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Git-Methodology)
 
+* [Initial Design and Development Plan](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Initial-Design-and-Development-Plan)
+
 Members: 
 1. Kayisha Naidoo 2562592
 2. Clare Cordeiro 2621295
