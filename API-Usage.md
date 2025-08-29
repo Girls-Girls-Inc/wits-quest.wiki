@@ -3,7 +3,7 @@
 This document describes how to interact with our backend services for collectibles, quests, users, locations, and leaderboards.
 
 **Base URL:**  
-`https://witsquest-hjggaxgwfgbeh0gk.brazilsouth-01.azurewebsites.net/`
+`https://witsquest-hjggaxgwfgbeh0gk.brazilsouth-01.azurewebsites.net`
 
 ---
 
