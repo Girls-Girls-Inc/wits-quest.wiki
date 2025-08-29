@@ -87,9 +87,99 @@ Clare: Planning doc; Tech-Stack doc finished; adding evidence for Git Methodolog
 
 Sephora: Git Methodology doc; fixed email edit; continues tables/profiles.
 
-
 ### Stakeholder Interaction
 <img width="947" height="702" alt="image" src="https://github.com/user-attachments/assets/957f4e11-cbbd-43cb-a1e4-e40a36835959" />
+
+
+## Sprint 2
+
+Sprint Planning (Aug 21, 2025)
+
+Roles & admin: Scrum Master = Lily. Create/add issues to GitHub Project “Collectables tings.”
+
+Initial assignments
+
+Kayisha: Quest page UI + display of quests
+
+Lily: Sign-in/Sign-up testing; Map/Location tracking
+
+Clare: Leaderboard
+
+Sephora: Quest creation page; Admin dashboard
+
+JD: Leaderboard
+
+Testing plan: Everyone to test. Frontend tests in src/; backend tests for controllers, routes, models.
+
+Decisions: Document & justify all third-party code.
+
+**Scrum 1 - 23 Aug**
+
+Done
+
+Clare: Leaderboard + backend tests
+
+JD: Leaderboard + backend tests
+
+Lily: Basic map display
+
+Next
+
+Lily: Add location pins
+
+Kayisha: Leaderboard page styling; Quest-creation UI
+
+Sephora: Quest-creation functionality
+
+Notes: Continue adding items to GitHub Project; keep third-party notes current.
+
+**Scrum 2 - 27 Aug**
+
+Progress
+
+Kayisha: Styled leaderboard; starting quests
+
+Clare: Maintenance; Collectables API (in progress)
+
+JD: Maintenance; Collectables API; finish leaderboard testing
+
+Sephora: Admin dashboard UI; next—location + quest-creation functionality
+
+Lily: (No update) Next—load quest coordinates
+
+Meeting: Sync with Yurisha for other team API at 20:00.
+
+Third-party: Everyone contributes docs; prepare to merge changes.
+
+Leaderboard rule: Use a combination key to separate Weekly / Monthly / Yearly boards.
+
+**Scrum 3 - 29 Aug**
+
+Done
+
+Clare: Collectables API and UI; wrote Third-Party Code docs
+
+JD: Finished collectables; some testing
+
+Sephora: Admin dashboard fully functional (Admin privileges visible by scrolling to far right)
+
+Kayisha: Fixed Google toast firing pre-login; styled NavBar; improved mobile leaderboard styling
+
+Lily: Added quest markers to map; testing for sign-in/sign-up, profile, components; wrote README, User Requirements, API docs
+
+Open/Next
+
+Kayisha: Start quests feature implementation
+
+Sephora: Wire up remaining quest-creation functionality (if any gaps)
+
+Lily: Continue map/location work (pins → coordinates → loading flows)
+
+Merge & QA: Merge third-party/doc changes; expand frontend and backend test coverage per Testing plan.
+
+
+### Stakeholder Interaction
+![Stakeholder Interaction](<img width="1510" height="451" alt="image" src="https://github.com/user-attachments/assets/ea26963c-94e6-44c7-bbce-6c9ce967c9af" />)
 
 
 
