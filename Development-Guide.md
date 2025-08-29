@@ -33,6 +33,7 @@ Create a `.env` file in the `backend/` directory:
 ```
 SUPABASE_URL=<your Supabase URL>
 SUPABASE_SERVICE_ROLE_KEY=<your Supabase Anonymous Key>
+WEB_URL=http://localhost:3000
 ```
 
 Your folder structure should look like this.
@@ -75,7 +76,7 @@ Create a `.env` in the `frontend/` directory, formatted as follows:
 VITE_SUPABASE_URL=<your Supabase URL>
 VITE_SUPABASE_ANON_KEY=<your Supabase Anonymous Key>
 VITE_WEB_URL=http://localhost:3000
-
+VITE_GOOGLE_MAPS_API_KEY=<your Google Maps Key>
 ```
 
 Your folder structure should look like this.
