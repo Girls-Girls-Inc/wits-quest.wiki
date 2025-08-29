@@ -93,7 +93,7 @@ Sephora: Git Methodology doc; fixed email edit; continues tables/profiles.
 
 ## Sprint 2
 
-Sprint Planning (Aug 21, 2025)
+### Sprint Planning (Aug 21, 2025)
 
 Roles & admin: Scrum Master = Lily. Create/add issues to GitHub Project “Collectables tings.”
 
