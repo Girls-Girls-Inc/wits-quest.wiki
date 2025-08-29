@@ -179,7 +179,7 @@ Merge & QA: Merge third-party/doc changes; expand frontend and backend test cove
 
 
 ### Stakeholder Interaction
-(<img width="1510" height="451" alt="image" src="https://github.com/user-attachments/assets/ea26963c-94e6-44c7-bbce-6c9ce967c9af" />)
+<img width="1510" height="451" alt="image" src="https://github.com/user-attachments/assets/ea26963c-94e6-44c7-bbce-6c9ce967c9af" />
 
 
 
