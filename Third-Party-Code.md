@@ -1,0 +1,1 @@
+Used GPT to assist with generating controller template for api
