@@ -1,3 +1,13 @@
-### ChatGPT
+## ChatGPT
+
+### Controllers for API
 
 We used GPT to help draft the initial controller template for our APIs. Its output was treated strictly as a starting point: every line was reviewed, adapted to our architecture, and verified with tests before inclusion. The prompt we used was also based on the controllers previously written in a different [project.](https://github.com/Girls-Girls-Inc/const-arch-app/tree/master/backend/controllers) We found the template useful to make sure that the controllers were consistent as well as functional.
+
+
+## Third Party Documentation
+
+### Supabase Documentation
+
+We made extensive use of the Supabase Documentation to set up our Database tables. We used it for setting up Security [policies](https://supabase.com/docs/guides/database/postgres/row-level-security) on our tables as well. The Documentation is well written and made it alot easier to ensure that we could secure tables in the database with Row Level Security.
+
