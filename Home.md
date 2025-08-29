@@ -15,3 +15,5 @@ A location-based game featuring quests centred on landmarks at the Wits Universi
 * [User Requirements](https://github.com/Girls-Girls-Inc/wits-quest/wiki/User-Requirements)
 
 * [Third-Party Code](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Third-Party-Code)
+
+* [API Usage](https://github.com/Girls-Girls-Inc/wits-quest/wiki/API-Usage)
