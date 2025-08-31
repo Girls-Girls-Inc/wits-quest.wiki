@@ -1,3 +1,6 @@
+## Primary Source
+[Conventional Commits v1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)
+
 ## Overview
 - **Conventional Commits** for clear, consistent commit history.  
 - **Branch hierarchy** with feature → dev → release → main → production.  
