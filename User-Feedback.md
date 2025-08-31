@@ -2,7 +2,69 @@
 
 We used a google form to collect User's feedback after trialing some of the core features of our app.
 
-Summary:
+### Summary(10 testers, so far):
+
+**Highlights**
+
+Overall design, font, animations, and colour scheme praised; concept is appealing.
+
+Core flows (Google Sign-In, map, leaderboard, badges) generally work, but there are several mobile-first, access-control, and UI consistency gaps.
+
+Key Issues by Area
+
+**Auth / Sign-Up**
+
+“Sign in with Google” triggers native “Please fill in this field” validation and, for one user, a “sign-up failed” notice.
+
+Request to add a Logout button.
+
+**Navigation & Mobile**
+
+On 360×800, app is “extremely difficult to use”; some left-nav icons disappear at larger widths.
+
+Navbar clipped on first tab; Leaderboard tab not visible on mobile; labels under icons suggested.
+
+**Profile**
+
+If signed in with Google, password change shouldn’t be shown by default.
+
+Add profile pictures; make the profile icon clearer; show a “Change password” button instead of inline fields.
+
+Brief explanatory text about what the profile page is for.
+
+**Leaderboard**
+
+Align refresh button with period dropdown; make controls same width.
+
+Improve empty state (e.g., “show all participants” or helpful copy); increase table width to avoid ID wrapping.
+
+Add small avatar per player.
+
+**Admin / Dashboard / Badges**
+
+Create Badge route fails (console error referencing handleUserUpdate).
+
+Admin page visible to non-admins; admin privilege table truncated.
+
+UI polish: missing page heading; off-centre buttons; small buttons on mobile; low-contrast input placeholders; inconsistent spacing; “Image URL” unclear (explain where it’s used); add loading indicator.
+
+For Location Creation: add a tappable map; clarify radius units (m vs km).
+
+**Home Page & Onboarding**
+
+Heading colour inconsistent; text hard to read.
+
+Add first-time guide/tour and a clear value statement (e.g., “Find collectibles on campus and challenge friends”).
+
+**Security / Access Control**
+
+Public access to API endpoints (e.g., /leaderboard) flagged—confirm intent; These are intentional. They are one of the 4 requested API endpoints.
+
+Feature Requests
+
+PWA/“download as an app”.
+
+More varied nav icons; badges on the home page; move “My Collectibles” lower.
 
 
 
