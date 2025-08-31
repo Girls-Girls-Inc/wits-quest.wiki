@@ -1,6 +1,6 @@
 # Summary of User Feedback
 
-We used a google form to collect User's feedback after trialing some of the core features of our app.
+We used a Google [form](https://docs.google.com/forms/d/e/1FAIpQLSdpNVwJkldfLiQ42pFO5Ic7PHw8KhOeu2THb0UgA64tP-1z4w/viewform?usp=header) to collect users' feedback after trialing some of the core features of our app.
 
 ### Summary(10 testers, so far):
 
