@@ -162,8 +162,6 @@ supabase.from.mockReturnValue(q);
 q.select.mockResolvedValue({ data: [{ id: 1, name: 'Cape Town' }], error: null });
 ```
 
-> This fixes the “`mQuery.mockReturnValueOnce is not a function`” error—return an object with the expected chain and set **what resolves** on the terminal call (`select.mockResolvedValue(...)`).
-
 ---
 
 # How to use automated tests
@@ -183,8 +181,6 @@ npm run test:frontend
 # Only backend tests
 npm run test:backend
 
-# Watch mode (frontend example)
-npx jest frontend/src/tests --watch
 
 # Coverage (sent to Codecov in CI)
 npm run test:coverage
