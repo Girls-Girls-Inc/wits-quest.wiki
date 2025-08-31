@@ -4,6 +4,11 @@
 
 We used GPT to help draft the initial controller template for our APIs. Its output was treated strictly as a starting point: every line was reviewed, adapted to our architecture, and verified with tests before inclusion. The prompt we used was also based on the controllers previously written in a different [project.](https://github.com/Girls-Girls-Inc/const-arch-app/tree/master/backend/controllers) We found the template useful to make sure that the controllers were consistent as well as functional.
 
+### Tests bug fixes
+
+We used GPT to help draft fixes and scaffolding for our Jest/React-Testing-Library suites. Its output was treated as a starting point: every suggestion was reviewed and adapted to our codebase and verified locally before inclusion.
+
+GPT proposed standard, well-known testing techniques, such as, a lightweight jsonResponse shim for Node (no built-in Response) and safe mocks for react-hot-toast, @react-google-maps/api, and navigator.geolocation.
 
 ## Third Party Documentation
 
