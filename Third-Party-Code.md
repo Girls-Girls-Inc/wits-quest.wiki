@@ -12,6 +12,25 @@ GPT proposed standard, well-known testing techniques, such as, a lightweight jso
 
 We used GPT as a debugging assistant for our test files because it helped us quickly synthesize fixes for issues where documentation was fragmented. GPT sped up error analysis and produced standard, conventional patterns we could implement immediately. We still reviewed the code to ensure correctness. This kept quality high while reducing time spent hunting for fixes.
 
+### RLS Policies and SQL
+ChatGPT provided example **Row Level Security (RLS)** policies and SQL functions:
+
+- `app_is_moderator(uid uuid)` helper function for role checks.
+- RLS policies for `userData` (self vs moderator read/write), `userInventory` (users only update their own rows), and `userQuests`.
+- SQL migration templates for enabling RLS, creating policies, and ensuring constraints.
+- Idempotent **upsert** patterns (`onConflict: "userId","collectibleId"`) with corresponding Postgres `UNIQUE` constraints.
+
+These SQL snippets used standard Postgres/Supabase syntax and were cross-checked with Supabase documentation. They ensured security and correctness for multi-user gameplay.
+
+### Frontend Integration
+ChatGPT generated React component scaffolding and helpers:
+
+- **QuestDetail.jsx & Map components** → Haversine distance function, map rendering with markers and radius circles, check-in & complete button handlers.  
+- **Quests.jsx & Dashboard.jsx** → state handling, Supabase fetch integration, error toasts.  
+- **Role watcher** → a React effect to check if the current user is a moderator.  
+
+All frontend code followed idiomatic React patterns. LLMs helped accelerate scaffolding but the final code was adapted to our exact API routes and tested in the app.
+
 ## Third Party Documentation
 
 ### Supabase Documentation
