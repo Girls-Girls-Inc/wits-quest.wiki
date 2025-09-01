@@ -153,7 +153,33 @@ Third-party: Everyone contributes docs; prepare to merge changes.
 
 Leaderboard rule: Use a combination key to separate Weekly / Monthly / Yearly boards.
 
-**Scrum 3 - 29 Aug**
+**Scrum 3 - 28 Aug**
+
+Done / Progress
+
+Clare: Collectibles CRUD API working; started exploring UI to display collectibles.
+
+JD: Backend leaderboard tests done; began collectibles backend testing.
+
+Sefora: Implemented quest & location creation; created admin branch (push pending).
+
+Kayisha: Restyled leaderboard (fixed pull issues); updated leaderboard controller to include username.
+
+Lily: No update tonight.
+
+Next
+
+Clare: Build collectibles display UI (cards/grid) and wire to API.
+
+JD: Finish collectibles backend tests; start frontend testing after latest merges.
+
+Sefora: Implement “make moderator” functionality; push admin branch.
+
+Kayisha: Continue leaderboard/UI polish; verify controller output in UI.
+
+Lily: Resume tasks as scheduled (map/location or backend as per plan).
+
+**Scrum 4 - 29th Aug**
 
 Done
 
@@ -176,6 +202,67 @@ Sephora: Wire up remaining quest-creation functionality (if any gaps)
 Lily: Continue map/location work (pins → coordinates → loading flows)
 
 Merge & QA: Merge third-party/doc changes; expand frontend and backend test coverage per Testing plan.
+
+**Scrum 5 - 31 Aug**
+
+Done
+
+Lily: “Add to quest” button in map.jsx; quest completion flow; badges on completion; pushed to prod.
+
+Kayisha: Styled Quest & Map pages; Profile “button” page; Dashboard UI tweaks; Google box scales.
+
+Sefora: Started Profile page UI.
+
+JD: Additional testing; researching test types; set up deeper Codecov analytics (beyond badge).
+
+Clare: Fixed Leaderboard; began ARIA label pass; added meeting minutes & proof-of-implementation to docs; documented Yurisha sync; added guard to prevent quest duplication.
+
+Next
+
+Lily: Continue backend API work; location flows polish.
+
+Kayisha: Further Dashboard/UI polish; improve Map UX; continue Profile page.
+
+Sefora: Finish Profile UI; proceed with schema docs + deployment notes.
+
+JD: Leaderboard widget on Dashboard; draft Testing docs with examples + coverage targets.
+
+Clare: Complete ARIA labels; finish API docs; expand testing docs.
+
+**Scrum 6 - 1 Sept**
+
+Focus / Open Items
+
+Roles & Admin: Scrum Master = Lily (unchanged). Keep adding issues to GitHub Project “Collectables tings.”
+
+Docs & Process:
+
+Database Schema Doc (owner: Sefora).
+
+Deployment info (owner: Sefora).
+
+API Docs (owner: Clare).
+
+Testing Docs (owner: JD & Clare).
+
+Continue Third-party Code justification log (everyone).
+
+Frontend/UX:
+
+Dashboard functions & styling (owner: Kayisha + JD for Leaderboard widget).
+
+Profile page completion (owners: Kayisha, Sefora).
+
+Map UI improvements & location-tracking polish (owner: Lily).
+
+Email validation (owner: Kayisha).
+
+QA & Coverage:
+
+Expand FE tests in src/; BE tests for controllers/routes/models (everyone).
+
+Publish Codecov trend/analytics in README & CI output (owner: JD).
+
 
 
 ### Stakeholder Interaction
