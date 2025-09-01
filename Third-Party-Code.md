@@ -6,9 +6,9 @@ We used GPT to help draft the initial controller template for our APIs. Its outp
 
 ### Tests bug fixes
 
-We used GPT to help draft fixes and scaffolding for our Jest/React-Testing-Library suites. Its output was treated as a starting point: every suggestion was reviewed and adapted to our codebase and verified locally before inclusion.
+For our Jest/React Testing Library test files, GPT was used to suggest bug fixes. We used its input for patching failing or flaky tests: every snippet was reviewed and validated locally and in CI before merging.
 
-GPT proposed standard, well-known testing techniques, such as, a lightweight jsonResponse shim for Node (no built-in Response) and safe mocks for react-hot-toast, @react-google-maps/api, and navigator.geolocation.
+GPT proposed standard, well-known testing techniques, such as, a lightweight jsonResponse shim for Node (no built-in Response) and safe mocks for react-hot-toast, @react-google-maps/api, and navigator.geolocation and stubbing chained Supabase calls with explicit terminal resolves. These are conventional testing techniques, not pasted third-party code.
 
 ## Third Party Documentation
 
