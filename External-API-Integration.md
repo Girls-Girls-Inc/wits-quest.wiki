@@ -1,1 +1,1 @@
-We have agreed to work with the Muscle Mommies Group to do our external API intergration. 
+We have agreed to work with the Muscle Mommies Group to do our external API intergration. They agreed to use our collectibles API and we decided to use [Upload](file:///C:/Users/clare/Downloads/ThriftFinder_Project_Description_Formatted.pdf) photo API for future quest/treasure hunt completion.
