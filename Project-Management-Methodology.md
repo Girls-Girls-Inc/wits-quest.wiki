@@ -269,5 +269,71 @@ Publish Codecov trend/analytics in README & CI output (owner: JD).
 <img width="1510" height="451" alt="image" src="https://github.com/user-attachments/assets/ea26963c-94e6-44c7-bbce-6c9ce967c9af" />
 
 
+**Meeting Minutes - 1 Sept**:
+
+Purpose
+
+Gather team feedback on current UX, rewards, and cross-team collaboration.
+
+Decisions / Direction
+
+Post-quest engagement: Add Rankings—points + badges will work together as a reward system.
+
+UI tweak: Change radius text color to red.
+
+Cross-team record: Produce a PDF documenting interaction with the other team (meeting minutes + comms bundle).
+
+Action Items
+
+Rankings
+
+Fix leaderboard display.
+
+Fix adding points to leaderboard.
+
+Profile page
+
+Add guidance text (“You can change your email, name, or password here.”).
+
+Improve profile page layout (avoid login look), add profile picture.
+
+Benchmark ideas from other sites and document options.
+
+Brainstorm UI/UX improvements.
+
+Assets / Branding
+
+Source a powerlines with sunset image for use as badge or banner.
+
+Deliverables
+
+PDF: “Interaction with Other Team” (includes meeting minutes + communication log).
+
+UI Updates: Red radius text; enhanced profile page; corrected leaderboard visuals/points flow.
+
+Asset: Powerlines-sunset image (licensed/attribution-ready).
+
+**Proof of feedback implementation**
+
+We moved the radius text on the maps page to the bottom as per request.
+
+Before:
+
+<img width="1503" height="788" alt="image" src="https://github.com/user-attachments/assets/cce815ba-3acf-46c7-841a-3aa935f5913d" />
+
+After:
+
+<img width="1093" height="817" alt="image" src="https://github.com/user-attachments/assets/9d0497a9-e655-45d8-9c0a-6aa204c8704a" />
+
+We changed the profile page to match the UI suggestions made by stakeholder.
+
+Before:
+
+<img width="1407" height="724" alt="image" src="https://github.com/user-attachments/assets/a595362a-2fab-4313-a370-efece3d63469" />
+
+After:
+
+<img width="1436" height="706" alt="image" src="https://github.com/user-attachments/assets/7f4acdd3-b11f-468f-831c-9dd149adcd8b" />
+
 
 
