@@ -2,7 +2,8 @@
 
 ## Entity-Relationship Diagram (ERD)
 
-<img width="1538" height="836" alt="supabase-schema-pnqidfbfwiwsieysgowz" src="https://github.com/user-attachments/assets/bd72e843-6a7d-44be-8fca-1e7df92feb54" />
+<img width="1577" height="706" alt="supabase-schema-pnqidfbfwiwsieysgowz (4)" src="https://github.com/user-attachments/assets/7d259e8d-1b8c-4c4a-aced-7cb8e051c733" />
+
 
 ## Overview 
 
@@ -54,6 +55,13 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | description | text | NULL | — | Description of the collectible. |
 | imageUrl | text | NULL | — | URL of the collectible’s image. |
 
+#### Justification
+- Normalization & reuse: Keeps badge/item definitions in one place; avoids duplication across quests and inventories.
+
+- Future-proofing: imageUrl + free-text fields let you change art/wording without schema changes; easy to add rarity/tags later.
+
+- Performance: Frequently read, rarely written → simple PK (id) is fast; add index on name if you’ll search by name.
+
 ### Table: `hunts`
 **Purpose:** Stores individual hunts/questions linked to quests.
 **Primary Key:** `id`
@@ -65,10 +73,17 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | created_at | timestamp with time zone | NOT NULL | now() | Timestamp of creation. |
 | questId | bigint | NULL | — | Quest this hunt belongs to. |
 | name | text | NULL | — | Name of the hunt. |
-| decription | text | NULL | — | Description of the hunt. (Typo in original) |
+| description | text | NULL | — | Description of the hunt. (Typo in original) |
 | question | text | NULL | — | Hunt’s question. |
 | answer | text | NULL | — | Expected answer to the hunt. |
 | timeLimit | bigint | NULL | — | Time limit in seconds for the hunt. |
+
+#### Justification
+- Modularity: Decouples question/answer units from quests, so one quest can have many steps.
+
+- Sequencing & timing: timeLimit (per hunt) supports varied difficulty/time-boxed steps.
+
+- Clean FK: questId drives cascade (optional) and simplifies retrieval WHERE questId = ?.
 
 ### Table: `leaderboard`
 **Purpose:** Tracks user points and ranks per period.
@@ -83,7 +98,9 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | periodStart | timestamp without time zone | NULL | — | Start timestamp of the period. |
 | periodEnd | timestamp without time zone | NULL | — | End timestamp of the period. |
 | points | bigint | NULL | — | Points earned by the user. |
-| rank | bigint | NULL | — | User’s rank for the period. |
+
+#### Justification
+- Temporal rankings: periodType + periodStart/periodEnd model weekly/monthly/yearly boards without new tables.
 
 ### Table: `locations`
 **Purpose:** Stores locations associated with quests.
@@ -96,6 +113,11 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | latitude | double precision | NULL | — | Latitude of location. |
 | longitude | double precision | NULL | — | Longitude of location. |
 | radius | double precision | NULL | — | Radius for geofencing. |
+
+### Justification
+- Geofencing-ready: Explicit latitude/longitude/radius fits point-in-circle checks on the client or via DB extensions.
+
+- Reusability: Multiple quests can share a location (campus landmarks) → reduces duplication.
 
 ### Table: `quests`
 **Purpose:** Stores quests with optional location and collectible.
@@ -115,6 +137,9 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | isActive | boolean | NULL | — | Indicates if quest is active. |
 | hasHunt? | boolean | NULL | false | Indicates if quest has hunts. |
 
+#### Justification
+- Composability: Optional collectibleId and locationId allow pure Q&A quests, location-only quests, or mixed hunts.
+
 ### Table: `userData`
 **Purpose:** Stores additional user info including moderator status.
 **Primary Key:** `userId`
@@ -127,6 +152,13 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | email | text | NULL | — | User email address. |
 | userId | uuid | NOT NULL | — | User ID from `auth.users`. |
 
+#### Justification
+- Separation of concerns: Extends auth.users without modifying the auth schema; keeps auth vendor upgrades safe.
+
+- Authorization: isModerator is the keystone for RLS policies and admin UX toggles.
+
+- PII minimization: Only stores what you need (email for convenience); profile extras can be added safely over time.
+
 ### Table: `userInventory`
 **Purpose:** Tracks collectibles earned by users.
 **Primary Key:** `id`
@@ -138,6 +170,11 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | userId | uuid | NOT NULL | — | User who earned collectible. |
 | collectibleId | bigint | NOT NULL | — | Collected item. |
 | earnedAt | timestamp with time zone | NOT NULL | — | Timestamp when collectible was earned. |
+
+#### Justification
+- Event-style history: One row per award keeps an audit trail (earnedAt)—great for achievements, dispute resolution, analytics.
+
+- Integrity: FKs ensure only valid users/collectibles; consider a unique constraint on (userId, collectibleId) if each item should be unique (badges) rather than stackable (coins).
 
 ### Table: `userQuests`
 **Purpose:** Tracks users’ quest progress.
@@ -153,4 +190,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 | isComplete | boolean | NULL | — | Whether user completed quest. |
 | completedAt | timestamp without time zone | NULL | — | Timestamp of completion. |
 
+#### Justification
+- Progress tracking: Stores step, isComplete, completedAt—minimal but sufficient for UIs and analytics.
 
+- Multiplicity: Allows multiple users on the same quest; add unique (userId, questId) if only one active instance is allowed per user.
