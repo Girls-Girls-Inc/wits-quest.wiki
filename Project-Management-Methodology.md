@@ -25,67 +25,67 @@ Scrum Leader: Lily
 
 **Task Assignments:**
 
-- Clare- Treasure hunt game mechanics
-- Sefora- Location Quest idea/mechanics
-- Kayisha- Collectibles/badges, Add old components
-- JD- Leaderboard mechanics
-- Lily- Supabase
+- Clare: Treasure hunt game mechanics
+- Sefora: Location Quest idea/mechanics
+- Kayish: Collectibles/badges, Add old components
+- JD: Leaderboard mechanics
+- Lily: Supabase
 
 ### Summary of Daily Sprints:
 
-**Scrum 1 — 7 Aug**
+#### **Scrum 1 — 7 Aug**
 
-Clare: Linter configured and running; next up: enable PR checks/workflow.
+- Clare: Linter configured and running; next up: enable PR checks/workflow.
 
-Kayisha: Basic UI + routing scaffolded; Login UI done; badges game mechanics added; plans UI cleanup.
+- Kayisha: Basic UI + routing scaffolded; Login UI done; badges game mechanics added; plans UI cleanup.
 
-Lily: Researched Supabase; starting implementation today.
+- Lily: Researched Supabase; starting implementation today.
 
-Sephora: Azure environment set up with first deployment; plans to create DB tables and user profiles.
+- Sephora: Azure environment set up with first deployment; plans to create DB tables and user profiles.
 
-Jedidiah (JD): Leaderboard logic implemented (Duolingo-style: streaks/points; penalties for wrong location/pinging/abandoning mid-quest); will set up testing.
+- Jedidiah (JD): Leaderboard logic implemented (Duolingo-style: streaks/points; penalties for wrong location/pinging/abandoning mid-quest); will set up testing.
 
-**Scrum 2 — 9 Aug**
+#### **Scrum 2 — 9 Aug**
 
-Clare: Linter configured; PR workflow set up.
+- Clare: Linter configured; PR workflow set up.
 
-Kayisha: Initial UI + routing; Login UI; badges game mechanics; planned UI cleanup, homepage/login/signup revamp; icon packages research.
+- Kayisha: Initial UI + routing; Login UI; badges game mechanics; planned UI cleanup, homepage/login/signup revamp; icon packages research.
 
-Lily: Researched Supabase; password Signup/Signin done; planned Google Sign-In.
+- Lily: Researched Supabase; password Signup/Signin done; planned Google Sign-In.
 
-Sephora: Azure setup + first deployment; planned DB tables and profiles.
+- Sephora: Azure setup + first deployment; planned DB tables and profiles.
 
-Jedidiah (JD): Leaderboard logic (Duolingo-style: streaks/points; penalties for wrong location/abandoning); planned testing setup, task generation, quest prompt engineering; tech-stack docs.
+- Jedidiah (JD): Leaderboard logic (Duolingo-style: streaks/points; penalties for wrong location/abandoning); planned testing setup, task generation, quest prompt engineering; tech-stack docs.
 
-Team: Move user stories to GitHub Projects/Actions; CI set for Monday.
+- Team: Move user stories to GitHub Projects/Actions; CI set for Monday.
 
-**Scrum 3 — 11 Aug**
+#### **Scrum 3 — 11 Aug**
 
-Kayisha: Tackling mobile UI; targets: User Requirements; Design & Development Plan.
+- Kayisha: Tackling mobile UI; targets: User Requirements; Design & Development Plan.
 
-Lily: Handles duplicate signup & forgot-password; contributes to Dev Methodology + D&D Plan.
+- Lily: Handles duplicate signup & forgot-password; contributes to Dev Methodology + D&D Plan.
 
-JD: Creating test files; contributes to Tech Stack + D&D Plan.
+- JD: Creating test files; contributes to Tech Stack + D&D Plan.
 
-Sephora: Tables + profile editing; new auth table & migrate users; Git Methodology.
+- Sephora: Tables + profile editing; new auth table & migrate users; Git Methodology.
 
-Clare: Most Wiki/Tech-Stack documentation completed.
+- Clare: Most Wiki/Tech-Stack documentation completed.
 
-**Scrum 4 — 13 Aug**
+#### **Scrum 4 — 13 Aug**
 
-UI/Assets: Switched assets to Jozy context; added gradient buttons.
+- UI/Assets: Switched assets to Jozy context; added gradient buttons.
 
-**Scrum 5 — 15 Aug**
+#### **Scrum 5 — 15 Aug**
 
-JD: Backend work in progress; drafting D&D Plan.
+- JD: Backend work in progress; drafting D&D Plan.
 
-Kayisha: Password reset UI; starting Dashboard; ongoing UI polish.
+- Kayisha: Password reset UI; starting Dashboard; ongoing UI polish.
 
-Lily: Finishing Development Guide; Google Sign-In completed; cleaned env handling; updated Supabase creds.
+- Lily: Finishing Development Guide; Google Sign-In completed; cleaned env handling; updated Supabase creds.
 
-Clare: Planning doc; Tech-Stack doc finished; adding evidence for Git Methodology.
+- Clare: Planning doc; Tech-Stack doc finished; adding evidence for Git Methodology.
 
-Sephora: Git Methodology doc; fixed email edit; continues tables/profiles.
+- Sephora: Git Methodology doc; fixed email edit; continues tables/profiles.
 
 ### Stakeholder Interaction
 <img width="947" height="702" alt="image" src="https://github.com/user-attachments/assets/957f4e11-cbbd-43cb-a1e4-e40a36835959" />
@@ -95,175 +95,163 @@ Sephora: Git Methodology doc; fixed email edit; continues tables/profiles.
 
 ### Sprint Planning (Aug 21, 2025)
 
-Roles & admin: Scrum Master = Lily. Create/add issues to GitHub Project “Collectables tings.”
+- Roles & admin: Scrum Master = Lily.
 
-Initial assignments
+#### **Initial assignments**
 
-Kayisha: Quest page UI + display of quests
+- Kayisha: Quest page UI + display of quests
 
-Lily: Sign-in/Sign-up testing; Map/Location tracking
+- Lily: Sign-in/Sign-up testing; Map/Location tracking
 
-Clare: Leaderboard
+- Clare: Leaderboard
 
-Sephora: Quest creation page; Admin dashboard
+- Sephora: Quest creation page; Admin dashboard
 
-JD: Leaderboard
+- JD: Leaderboard
 
-Testing plan: Everyone to test. Frontend tests in src/; backend tests for controllers, routes, models.
+- Testing plan: Everyone to test. Frontend tests in src/; backend tests for controllers, routes, models.
 
-Decisions: Document & justify all third-party code.
+- Decisions: Document & justify all third-party code.
 
-**Scrum 1 - 23 Aug**
+#### **Scrum 1 - 23 Aug**
 
-Done
+*Done*
 
-Clare: Leaderboard + backend tests
+- Clare: Leaderboard + backend tests
 
-JD: Leaderboard + backend tests
+- JD: Leaderboard + backend tests
 
-Lily: Basic map display
+- Lily: Basic map display
 
-Next
+_Next_
 
-Lily: Add location pins
+- Lily: Add location pins
 
-Kayisha: Leaderboard page styling; Quest-creation UI
+- Kayisha: Leaderboard page styling; Quest-creation UI
 
-Sephora: Quest-creation functionality
+- Sephora: Quest-creation functionality
 
-Notes: Continue adding items to GitHub Project; keep third-party notes current.
+- Notes: Continue adding items to GitHub Project; keep third-party notes current.
 
-**Scrum 2 - 27 Aug**
+#### **Scrum 2 - 27 Aug**
 
-Progress
+*Done*
 
-Kayisha: Styled leaderboard; starting quests
+- Kayisha: Styled leaderboard; starting quests
 
-Clare: Maintenance; Collectables API (in progress)
+- Clare: Maintenance; Collectables API (in progress)
 
-JD: Maintenance; Collectables API; finish leaderboard testing
+- JD: Maintenance; Collectables API; finish leaderboard testing
 
-Sephora: Admin dashboard UI; next—location + quest-creation functionality
+- Sephora: Admin dashboard UI; next—location + quest-creation functionality
 
-Lily: (No update) Next—load quest coordinates
+- Lily: (No update) Next—load quest coordinates
 
-Meeting: Sync with Yurisha for other team API at 20:00.
+- Meeting: Meet with Yurisha for other team API at 20:00.
 
-Third-party: Everyone contributes docs; prepare to merge changes.
+- Third-party: Everyone contributes docs; prepare to merge changes.
 
-Leaderboard rule: Use a combination key to separate Weekly / Monthly / Yearly boards.
+#### **Scrum 3 - 28 Aug**
 
-**Scrum 3 - 28 Aug**
+*Done*
 
-Done / Progress
+- Clare: Collectibles CRUD API working; started exploring UI to display collectibles.
 
-Clare: Collectibles CRUD API working; started exploring UI to display collectibles.
+- JD: Backend leaderboard tests done; began collectibles backend testing.
 
-JD: Backend leaderboard tests done; began collectibles backend testing.
+- Sefora: Implemented quest & location creation; created admin branch (push pending).
 
-Sefora: Implemented quest & location creation; created admin branch (push pending).
+- Kayisha: Restyled leaderboard (fixed pull issues); updated leaderboard controller to include username.
 
-Kayisha: Restyled leaderboard (fixed pull issues); updated leaderboard controller to include username.
+- Lily: No update tonight.
 
-Lily: No update tonight.
+*Next*
 
-Next
+- Clare: Build collectibles display UI (cards/grid) and wire to API.
 
-Clare: Build collectibles display UI (cards/grid) and wire to API.
+- JD: Finish collectibles backend tests; start frontend testing after latest merges.
 
-JD: Finish collectibles backend tests; start frontend testing after latest merges.
+- Sefora: Implement “make moderator” functionality; push admin branch.
 
-Sefora: Implement “make moderator” functionality; push admin branch.
+- Kayisha: Continue leaderboard/UI polish; verify controller output in UI.
 
-Kayisha: Continue leaderboard/UI polish; verify controller output in UI.
+- Lily: Resume tasks as scheduled (map/location or backend as per plan).
 
-Lily: Resume tasks as scheduled (map/location or backend as per plan).
+#### **Scrum 4 - 29th Aug**
 
-**Scrum 4 - 29th Aug**
+*Done*
 
-Done
+- Clare: Collectables API and UI; wrote Third-Party Code docs
 
-Clare: Collectables API and UI; wrote Third-Party Code docs
+- JD: Finished collectables; some testing
 
-JD: Finished collectables; some testing
+- Sephora: Admin dashboard fully functional (Admin privileges visible by scrolling to far right)
 
-Sephora: Admin dashboard fully functional (Admin privileges visible by scrolling to far right)
+- Kayisha: Fixed Google toast firing pre-login; styled NavBar; improved mobile leaderboard styling
 
-Kayisha: Fixed Google toast firing pre-login; styled NavBar; improved mobile leaderboard styling
+- Lily: Added quest markers to map; testing for sign-in/sign-up, profile, components; wrote README, User Requirements, API docs
 
-Lily: Added quest markers to map; testing for sign-in/sign-up, profile, components; wrote README, User Requirements, API docs
+*Next*
 
-Open/Next
+- Kayisha: Start quests feature implementation
 
-Kayisha: Start quests feature implementation
+- Sephora: Wire up remaining quest-creation functionality (if any gaps)
 
-Sephora: Wire up remaining quest-creation functionality (if any gaps)
+- Lily: Continue map/location work (pins → coordinates → loading flows)
 
-Lily: Continue map/location work (pins → coordinates → loading flows)
+- Merge & QA: Merge third-party/doc changes; expand frontend and backend test coverage per Testing plan.
 
-Merge & QA: Merge third-party/doc changes; expand frontend and backend test coverage per Testing plan.
+#### **Scrum 5 - 31 Aug**
 
-**Scrum 5 - 31 Aug**
+*Done*
 
-Done
+- Lily: “Add to quest” button in map.jsx; quest completion flow; badges on completion; pushed to prod.
 
-Lily: “Add to quest” button in map.jsx; quest completion flow; badges on completion; pushed to prod.
+- Kayisha: Styled Quest & Map pages; Profile “button” page; Dashboard UI tweaks; Google box scales.
 
-Kayisha: Styled Quest & Map pages; Profile “button” page; Dashboard UI tweaks; Google box scales.
+- Sefora: Started Profile page UI.
 
-Sefora: Started Profile page UI.
+- JD: Additional testing; researching test types; set up deeper Codecov analytics (beyond badge).
 
-JD: Additional testing; researching test types; set up deeper Codecov analytics (beyond badge).
+- Clare: Fixed Leaderboard; began ARIA label pass; added meeting minutes & proof-of-implementation to docs; documented Yurisha sync; added guard to prevent quest duplication.
 
-Clare: Fixed Leaderboard; began ARIA label pass; added meeting minutes & proof-of-implementation to docs; documented Yurisha sync; added guard to prevent quest duplication.
+*Next*
 
-Next
+- Lily: Continue backend API work; location flows polish.
 
-Lily: Continue backend API work; location flows polish.
+- Kayisha: Further Dashboard/UI polish; improve Map UX; continue Profile page.
 
-Kayisha: Further Dashboard/UI polish; improve Map UX; continue Profile page.
+- Sefora: Finish Profile UI; proceed with schema docs + deployment notes.
 
-Sefora: Finish Profile UI; proceed with schema docs + deployment notes.
+- JD: Leaderboard widget on Dashboard; draft Testing docs with examples + coverage targets.
 
-JD: Leaderboard widget on Dashboard; draft Testing docs with examples + coverage targets.
+- Clare: Complete ARIA labels; finish API docs; expand testing docs.
 
-Clare: Complete ARIA labels; finish API docs; expand testing docs.
+#### **Scrum 6 - 1 Sept**
 
-**Scrum 6 - 1 Sept**
+*Done*
 
-Focus / Open Items
+- Kayisha: Styled Quest & Map pages; built Profile “button” page; refined Dashboard UI; adjusted Google box scaling.
 
-Roles & Admin: Scrum Master = Lily (unchanged). Keep adding issues to GitHub Project “Collectables tings.”
+- Clare: Fixed leaderboard issues; began ARIA label review; added meeting minutes & proof of implementation to docs; documented Yurisha meeting; added guard against quest duplication.
 
-Docs & Process:
+- Lily: Implemented “Add to quest” button in map.jsx; quest completion flow finished; badges awarded on completion; changes pushed to production.
 
-Database Schema Doc (owner: Sefora).
+- JD: Conducted testing; researched advanced testing methods; integrated more detailed Codecov analytics (beyond the badge).
 
-Deployment info (owner: Sefora).
+- Sefora: Began Profile page UI implementation.
 
-API Docs (owner: Clare).
+*Next*
 
-Testing Docs (owner: JD & Clare).
+- Kayisha: Continue Dashboard/UI polish; improve Map UX; expand Profile page work.
 
-Continue Third-party Code justification log (everyone).
+- Clare: Complete ARIA label updates; finish API documentation; extend testing documentation.
 
-Frontend/UX:
+- Lily: Continue backend API/location work; polish map & quest flows.
 
-Dashboard functions & styling (owner: Kayisha + JD for Leaderboard widget).
+- JD: Add leaderboard widget to Dashboard; draft Testing documentation with examples and coverage targets.
 
-Profile page completion (owners: Kayisha, Sefora).
-
-Map UI improvements & location-tracking polish (owner: Lily).
-
-Email validation (owner: Kayisha).
-
-QA & Coverage:
-
-Expand FE tests in src/; BE tests for controllers/routes/models (everyone).
-
-Publish Codecov trend/analytics in README & CI output (owner: JD).
-
-
+- Sefora: Finish Profile UI; prepare schema docs and deployment notes.
 
 ### Stakeholder Interaction
 <img width="1510" height="451" alt="image" src="https://github.com/user-attachments/assets/ea26963c-94e6-44c7-bbce-6c9ce967c9af" />
@@ -271,67 +259,36 @@ Publish Codecov trend/analytics in README & CI output (owner: JD).
 
 **Meeting Minutes - 1 Sept**:
 
-Purpose
+*Purpose*
 
-Gather team feedback on current UX, rewards, and cross-team collaboration.
+- Gather team feedback on current UX, rewards, and cross-team collaboration.
 
-Decisions / Direction
-
-Post-quest engagement: Add Rankings—points + badges will work together as a reward system.
-
-UI tweak: Change radius text color to red.
-
-Cross-team record: Produce a PDF documenting interaction with the other team (meeting minutes + comms bundle).
-
-Action Items
-
-Rankings
-
-Fix leaderboard display.
-
-Fix adding points to leaderboard.
-
-Profile page
-
-Add guidance text (“You can change your email, name, or password here.”).
-
-Improve profile page layout (avoid login look), add profile picture.
-
-Benchmark ideas from other sites and document options.
-
-Brainstorm UI/UX improvements.
-
-Assets / Branding
-
-Source a powerlines with sunset image for use as badge or banner.
-
-Deliverables
-
-PDF: “Interaction with Other Team” (includes meeting minutes + communication log).
-
-UI Updates: Red radius text; enhanced profile page; corrected leaderboard visuals/points flow.
-
-Asset: Powerlines-sunset image (licensed/attribution-ready).
+*Action Items*
+- Fix leaderboard display.
+- Improve profile page layout (avoid login look), add profile picture.
+- Brainstorm ideas from other sites and document options for profile page.
+- Source a powerlines with sunset image for use as badge or banner.
+- PDF: “Interaction with Other Team” (includes meeting minutes + communication log).
 
 **Proof of feedback implementation**
 
 We moved the radius text on the maps page to the bottom as per request.
 
-Before:
+*Before:*
 
 <img width="1503" height="788" alt="image" src="https://github.com/user-attachments/assets/cce815ba-3acf-46c7-841a-3aa935f5913d" />
 
-After:
+*After:*
 
 <img width="1093" height="817" alt="image" src="https://github.com/user-attachments/assets/9d0497a9-e655-45d8-9c0a-6aa204c8704a" />
 
-We changed the profile page to match the UI suggestions made by stakeholder.
+- We changed the profile page to match the UI suggestions made by stakeholder.
 
-Before:
+*Before:*
 
 <img width="1407" height="724" alt="image" src="https://github.com/user-attachments/assets/a595362a-2fab-4313-a370-efece3d63469" />
 
-After:
+*After:*
 
 <img width="1436" height="706" alt="image" src="https://github.com/user-attachments/assets/7f4acdd3-b11f-468f-831c-9dd149adcd8b" />
 
