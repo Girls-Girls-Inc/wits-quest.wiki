@@ -44,6 +44,10 @@ This ensured visual consistency while allowing more focus on core functionality 
 GPT was given the scope of the project and asked to draft initial database tables.  
 This provided a strong baseline schema which the team reviewed, modified, and built upon to fit project requirements.
 
+### Jest Testing
+GPT helped improve test reliability and maintainability by suggesting standard patterns, safe mocks, and proper handling of asynchronous Supabase calls. Recommendations on setup/teardown, unit vs. integration tests, and consistent error feedback were reviewed and adapted to our architecture, ensuring robust, dependable test coverage.
+
+
 ## Third Party Documentation
 
 ### Supabase Documentation
