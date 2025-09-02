@@ -176,11 +176,11 @@ npm i
 npm test
 
 # Only frontend tests
-npm run test:frontend
+cd frontend
+npm run test
 
 # Only backend tests
-npm run test:backend
-
+npm run test
 
 # Coverage (sent to Codecov in CI)
 npm run test:coverage
