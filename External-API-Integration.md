@@ -1,6 +1,6 @@
 # External API Introduction
 
-We have agreed to work with the Muscle Mommies Group to do our external API integration. They agreed to use our collectibles API to allow users on their app to receive rewards for thrifting, and we decided to use Upload Photos for future quest/treasure hunt completion.
+We have agreed to work with the Muscle Mommies Group to do our external API integration. They agreed to use our quest create API to allow them to create quests for visiting thrift stores, and we decided to use Upload Photos for future quest/treasure hunt completion.
 
 [ThriftFinder_Project_Description_Formatted.pdf](https://github.com/user-attachments/files/22084549/ThriftFinder_Project_Description_Formatted.pdf)
 
@@ -23,3 +23,14 @@ Meeting with both teams held on Aug 27 at 8PM
 Docs on Collectibles API completed and sent to Muscle Mommies team as well as a request for any available APIs
 
 <img width="1238" height="453" alt="image" src="https://github.com/user-attachments/assets/65f73f0c-034e-4326-b036-e96d41f8ddf0" />
+
+2 Sept - Docs on External APIs sent to Girls' Girls
+
+* Note: Muscle Mommies has now decided to instead use our quest creation API. This is also available for their use.
+
+[Muscle Mommies External API Doc](https://tino-ryan.github.io/Muscle-mommies/api_documentation/)
+
+<img width="765" height="217" alt="image" src="https://github.com/user-attachments/assets/51b994ec-6732-4e0d-a82a-4571aa4a9dcd" />
+
+
+
