@@ -92,9 +92,10 @@ After:
 
 <img width="1741" height="833" alt="image" src="https://github.com/user-attachments/assets/ff11df63-56f7-4c44-bad1-ee0d9a0002c2" />
 
-Before: 
+“Sign in with Google” triggers native “Please fill in this field” validation.
 
-“Sign in with Google” triggers native “Please fill in this field” validation and, for one user, a “sign-up failed” notice.
+Before: 
+<img width="1898" height="805" alt="image" src="https://github.com/user-attachments/assets/43b5c816-0181-4912-94b1-770d9760c2b2" />
 
 
 After: 
