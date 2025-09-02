@@ -41,6 +41,21 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - `leaderboard.userId → auth.users.id`
 - `userData.userId → auth.users.id`
 
+#### Justification
+- 3NF with pragmatic edges: Core entities are cleanly normalized (Users, Quests, Collectibles, Locations) with relationship tables (userInventory, userQuests) to avoid duplication and enable analytics.
+
+- Clear access patterns:
+
+        - Read-heavy paths (quests, collectibles, leaderboard) are flat and index-friendly.
+
+        - Write paths (completions, awards) are append-style for durability and auditing.
+
+- Gamification fit: Explicit pointsAchievable, userInventory, and time-boxed leaderboard support badges + points + periodic competitions.
+
+- Geo-capability: locations keeps geospatial concerns isolated and upgradable (PostGIS later without redesign).
+
+- Operational resilience: Temporal fields (createdAt, earnedAt, completedAt, leaderboard period fields) preserve historical truth even if rules change.
+
 ## Data Dictionary: Table Definitions
 
 ### Table: `collectibles`
