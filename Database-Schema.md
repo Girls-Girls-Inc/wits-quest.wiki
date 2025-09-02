@@ -2,7 +2,7 @@
 
 ## Entity-Relationship Diagram (ERD)
 
-<img width="1577" height="706" alt="supabase-schema-pnqidfbfwiwsieysgowz (4)" src="https://github.com/user-attachments/assets/7d259e8d-1b8c-4c4a-aced-7cb8e051c733" />
+<img src="https://github.com/user-attachments/assets/7d259e8d-1b8c-4c4a-aced-7cb8e051c733" />
 
 
 ## Overview 
