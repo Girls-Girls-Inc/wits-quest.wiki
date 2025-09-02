@@ -95,8 +95,8 @@ After:
 “Sign in with Google” triggers native “Please fill in this field” validation.
 
 Before: 
-<img width="1898" height="805" alt="image" src="https://github.com/user-attachments/assets/43b5c816-0181-4912-94b1-770d9760c2b2" />
+<img width="100%" height="805" alt="image" src="https://github.com/user-attachments/assets/43b5c816-0181-4912-94b1-770d9760c2b2" />
 
 
 After: 
-<img width="1487" height="835" alt="image" src="https://github.com/user-attachments/assets/3793cb36-23a1-4961-ab1b-b01aec2e188f" />
+<img width="100%" height="835" alt="image" src="https://github.com/user-attachments/assets/3793cb36-23a1-4961-ab1b-b01aec2e188f" />
