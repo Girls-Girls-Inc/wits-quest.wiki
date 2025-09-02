@@ -56,7 +56,8 @@ Authorization: Bearer <your-access-token>
   - `GET /quests`
   - Query params: `createdBy`
 - **Get a quest by ID**
-  - `GET /quests/:id`
+  - `GET /quests/:id`  
+  - `id` -> `userId`
 - **Create a quest**
   - `POST /quests`
   - Body: `{ name, description, collectibleId, locationId, pointsAchievable, isActive?, createdBy }`
