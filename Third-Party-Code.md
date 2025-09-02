@@ -36,6 +36,13 @@ ChatGPT generated CSS classes and layout helpers:
 
 All frontend code followed idiomatic React patterns. LLMs helped accelerate scaffolding and styling, but the final code was adapted to our exact API routes, design system, and tested in the app.
 
+### Styling Workflow
+Used GPT to apply consistent styling across pages. After coding basic functionality of a feature, a pre-styled page from a team member was provided, and GPT was asked to apply the same design language to the new component.  
+This ensured visual consistency while allowing more focus on core functionality rather than manual CSS adjustments.
+
+### Database Design
+GPT was given the scope of the project and asked to draft initial database tables.  
+This provided a strong baseline schema which the team reviewed, modified, and built upon to fit project requirements.
 
 ## Third Party Documentation
 
