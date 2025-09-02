@@ -21,7 +21,8 @@ The following resources are currently in use for the Wits Quest project:
 | witsquest  | App Service    | Brazil South | wits_quest     | Azure for Students | 12 days ago  |
 | wits_quest | Resource Group | Brazil South | wits_quest     | Azure for Students | 25 days ago  |
 
-These resources are primarily used for hosting the web application and managing related Azure services.
+These resources are primarily used to host the web application and manage supporting Azure services. The Brazil South region was selected because Wits’ policies currently restrict the use of South African Azure servers.
+
 
 ## Creating a Resource
 
