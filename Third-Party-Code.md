@@ -1,11 +1,9 @@
 ## ChatGPT/Claude/LLMs
 
 ### Controllers for APIs
-
 We used GPT to help draft the initial controller template for our APIs. Its output was treated strictly as a starting point: every line was reviewed, adapted to our architecture, and verified with tests before inclusion. The prompt we used was also based on the controllers previously written in a different [project.](https://github.com/Girls-Girls-Inc/const-arch-app/tree/master/backend/controllers) We found the template useful to make sure that the controllers were consistent as well as functional.
 
 ### Tests bug fixes
-
 For our Jest/React Testing Library test files, GPT was used to suggest bug fixes. We used its input for patching failing or flaky tests: every snippet was reviewed and validated locally and in CI before merging.
 
 GPT proposed standard, well-known testing techniques, such as, a lightweight jsonResponse shim for Node (no built-in Response) and safe mocks for react-hot-toast, @react-google-maps/api, and navigator.geolocation and stubbing chained Supabase calls with explicit terminal resolves. These are conventional testing techniques, not pasted third-party code.
@@ -29,11 +27,17 @@ ChatGPT generated React component scaffolding and helpers:
 - **Quests.jsx & Dashboard.jsx** → state handling, Supabase fetch integration, error toasts.  
 - **Role watcher** → a React effect to check if the current user is a moderator.  
 
-All frontend code followed idiomatic React patterns. LLMs helped accelerate scaffolding but the final code was adapted to our exact API routes and tested in the app.
+### Frontend Styling
+ChatGPT generated CSS classes and layout helpers:
+
+- **Profile** → responsive design, avatar sizing and alignment.  
+- **Quest cards & Dashboard tables** → grid/flex styling, spacing, hover states, and consistent typography.  
+- **Leaderboard & Login/Signup pages** → color palette integration, button styles, responsive tables.  
+
+All frontend code followed idiomatic React patterns. LLMs helped accelerate scaffolding and styling, but the final code was adapted to our exact API routes, design system, and tested in the app.
+
 
 ## Third Party Documentation
 
 ### Supabase Documentation
-
-We made extensive use of the Supabase Documentation to set up our Database tables. We used it for setting up Security [policies](https://supabase.com/docs/guides/database/postgres/row-level-security) on our tables as well. The Documentation is well written and made it alot easier to ensure that we could secure tables in the database with Row Level Security.
-
+We made extensive use of the Supabase Documentation to set up our Database tables. We used it for setting up Security [policies](https://supabase.com/docs/guides/database/postgres/row-level-security) on our tables as well. The Documentation is well written and made it a lot easier to ensure that we could secure tables in the database with Row Level Security.
