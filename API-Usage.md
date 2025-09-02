@@ -38,24 +38,52 @@ Authorization: Bearer <your-access-token>
   - `DELETE /collectibles/:id`
   - Requires moderator privileges
 - **List collectibles for a user**
-  - `GET /collectibles/user/:userId`
+  - `GET /users/:userId/collectibles`
   - Requires authentication (moderators can view any user)
+- **Add a collectible to a user's inventory**
+  - `POST /users/:userId/collectibles/:collectibleId`
+  - Body: `{ earnedAt? }`
+  - Requires authentication (moderators or the user themself)
+- **Dropdown/simple list**
+  - `GET /collectibles/simple`
+  - Query params: `id`, `name`
+
+---
 
 ### Quests
 
 - **List all quests**
   - `GET /quests`
+  - Query params: `createdBy`
 - **Get a quest by ID**
   - `GET /quests/:id`
 - **Create a quest**
   - `POST /quests`
+  - Body: `{ name, description, collectibleId, locationId, pointsAchievable, isActive?, createdBy }`
   - Requires authentication
 - **Update a quest**
-  - `PATCH /quests/:id`
+  - `PUT /quests/:id`
+  - Body: `{ name?, description?, collectibleId?, locationId?, pointsAchievable?, isActive? }`
   - Requires moderator privileges
 - **Delete a quest**
   - `DELETE /quests/:id`
   - Requires moderator privileges
+
+#### User Quests
+
+- **Add a quest to the current user's list**
+  - `POST /user-quests`
+  - Body: `{ questId }`
+  - Requires authentication
+- **List current user's quests**
+  - `GET /user-quests`
+  - Requires authentication
+- **Mark a quest as complete**
+  - `POST /user-quests/:id/complete`
+  - Body: `{ questId }`
+  - Requires authentication
+
+---
 
 ### Users
 
@@ -65,7 +93,13 @@ Authorization: Bearer <your-access-token>
   - `GET /users/:id`
 - **Update a user**
   - `PATCH /users/:id`
+  - Body: `{ isModerator?, ...otherFields }`
+  - Requires authentication (moderator for isModerator)
+- **Get current user profile**
+  - `GET /users/me`
   - Requires authentication
+
+---
 
 ### Locations
 
@@ -75,13 +109,17 @@ Authorization: Bearer <your-access-token>
   - `GET /locations/:id`
 - **Create a location**
   - `POST /locations`
+  - Body: `{ name, latitude, longitude, radius }`
   - Requires moderator privileges
 - **Update a location**
   - `PATCH /locations/:id`
+  - Body: `{ name?, latitude?, longitude?, radius? }`
   - Requires moderator privileges
 - **Delete a location**
   - `DELETE /locations/:id`
   - Requires moderator privileges
+
+---
 
 ### Leaderboard
 
@@ -105,5 +143,10 @@ curl -H "Authorization: Bearer <your-access-token>" \
 - All endpoints return JSON.
 - For protected endpoints, you must provide a valid Supabase JWT.
 - Moderator-only endpoints require the user to have moderator privileges.
+- Some endpoints may require additional fields; see the backend code for details.
 
 ---
+
+## Contact
+
+For questions or issues, please open an issue on our repository
