@@ -92,6 +92,7 @@ Authorization: Bearer <your-access-token>
   - `GET /users`
 - **Get a user by ID**
   - `GET /users/:id`
+  - `id` -> `userId`
 - **Update a user**
   - `PATCH /users/:id`
   - Body: `{ isModerator?, ...otherFields }`
