@@ -97,9 +97,6 @@ Authorization: Bearer <your-access-token>
   - `PATCH /users/:id`
   - Body: `{ isModerator?, ...otherFields }`
   - Requires authentication (moderator for isModerator)
-- **Get current user profile**
-  - `GET /users/me`
-  - Requires authentication
 
 ---
 
