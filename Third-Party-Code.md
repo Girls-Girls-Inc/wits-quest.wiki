@@ -53,7 +53,7 @@ GPT helped improve test reliability and maintainability by suggesting standard p
 ### Supabase Documentation
 We made extensive use of the Supabase Documentation to set up our Database tables. We used it for setting up Security [policies](https://supabase.com/docs/guides/database/postgres/row-level-security) on our tables as well. The Documentation is well written and made it a lot easier to ensure that we could secure tables in the database with Row Level Security.
 
-## Google Maps Documentation
+### Google Maps Documentation
 
 We relied on the [Google Maps JavaScript API documentation](https://developers.google.com/maps/documentation/javascript) when integrating maps into the frontend. This helped us configure markers, circles for quest radii, and geolocation features. 
 
