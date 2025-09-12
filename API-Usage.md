@@ -51,10 +51,7 @@ Authorization: Bearer <your-access-token>
   - `POST /users/:userId/collectibles/:collectibleId`
   - _Adds a collectible to a user's inventory (idempotent). Requires authentication (moderator or self)._
   - Body: `{ earnedAt? }`
-- **Dropdown/simple list**
-  - `GET /collectibles/simple`
-  - _Returns a simple list of collectibles for dropdowns or quick lookups._
-  - Query params: `id`, `name`
+
 
 ---
 
