@@ -36,7 +36,7 @@ Authorization: Bearer <your-access-token>
 - **Create a collectible**
   - `POST /collectibles`
   - _Creates a new collectible. Requires authentication._
-  - Body: `{ name, description?, imageUrl?, createdAt? }`
+  - Body: `{ id, name, description?, imageUrl?, createdAt? }`
 - **Update a collectible**
   - `PATCH /collectibles/:id`
   - _Updates fields of an existing collectible. Requires moderator privileges._
