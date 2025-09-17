@@ -32,5 +32,11 @@ Docs on Collectibles API completed and sent to Muscle Mommies team as well as a 
 
 <img width="765" height="217" alt="image" src="https://github.com/user-attachments/assets/51b994ec-6732-4e0d-a82a-4571aa4a9dcd" />
 
+## Continued communication with Muscle Mommies
+
+17 Sept - Continued to communicate with the Muscle Mommies group to ensure that the API was functional for them.
+<img width="1161" height="156" alt="image" src="https://github.com/user-attachments/assets/5d41cfc2-dc42-483a-b001-657dd9b3814b" />
+
+
 
 
