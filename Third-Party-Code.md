@@ -98,14 +98,14 @@ babel-plugin-transform-vite-meta-env | ^1.0.3 | Transforms import.meta.env in Ba
 concurrently | ^9.2.1 | Run multiple scripts at once (e.g., backend + Vite dev server).
 eslint | ^9.32.0 | Linter for JS/JSX.
 eslint-plugin-react | ^7.37.5 | React-specific ESLint rules.
-express | ^5.1.0 | Duplicate of runtime dep. Usually keep only in dependencies.
+express | ^5.1.0 | Duplicate of runtime dep; normally keep only under dependencies.
 globals | ^16.3.0 | Shareable list of global variables for ESLint config.
 identity-obj-proxy | ^3.0.0 | Proxy for CSS Modules in Jest (so CSS imports don’t break tests).
 jest | ^30.1.1 | Test runner/framework.
 jest-environment-jsdom | ^30.1.2 | JSDOM environment for Jest (browser-like DOM in tests).
 nodemon | ^3.1.10 | Auto-restarts Node server on file changes (dev only).
-react-hot-toast | ^2.5.2 | Toast notifications for React. If used in app at runtime, move to dependencies.
-react-router-dom | ^7.7.1 | Client-side routing for React. If used in app at runtime, move to dependencies.
+react-hot-toast | ^2.5.2 | Toast notifications for React. If used at runtime, move to dependencies.
+react-router-dom | ^7.7.1 | Client-side routing for React. If used at runtime, move to dependencies.
 supertest | ^7.1.4 | HTTP assertions for testing Express routes.
 
 </body></html><!--EndFragment-->
