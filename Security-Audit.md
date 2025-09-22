@@ -21,7 +21,10 @@ We also employed [npm audit](https://docs.npmjs.com/cli/v8/commands/npm-audit) t
 
 ## Manual audit
 
-Finally, we decided to mannually check if we had any of the known vulnerable dependencies previously referenced. Since our project does not have an extensive [list of dependencies](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Third-Party-Code), it was relatively easy to simply check if any of the packages linked to supply chain attacks were in our project. We found that none of them are. 
+Finally, we decided to mannually check if we had any of the known vulnerable dependencies previously referenced. Since our project does not have an extensive [list of dependencies](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Third-Party-Code), it was relatively easy to simply check if any of the packages linked to supply chain attacks were in our project's package.json. We found that none of them are. 
+
+<img width="1641" height="410" alt="image" src="https://github.com/user-attachments/assets/1987cb6b-c9e0-435e-9eda-4d02ec542e9c" />
+
 
 ## Prevention
 
