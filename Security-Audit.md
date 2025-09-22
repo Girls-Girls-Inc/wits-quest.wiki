@@ -16,9 +16,12 @@ Our first step was to set up Github [security features](https://github.com/Girls
 
 We also employed [npm audit](https://docs.npmjs.com/cli/v8/commands/npm-audit) to ensure we were not using vulnerable packages. Npm audit checks the dependencies in your project against a list of known vulnerable dependencies. We received a 0 vulnerabilities found response after running this automatic audit.
 
+<img width="907" height="73" alt="image" src="https://github.com/user-attachments/assets/52bcc417-db92-4b89-b088-e8d26d68e118" />
+
+
 ## Manual audit
 
-Finally, we decided to mannually check if we had any of the known vulnerable dependencies previously referenced. Since our project does not have an extensive list of dependencies, it was relatively easy to simply check if any of the packages linked to supply chain attacks mentioned at the top of this article were in our project. We found that none of them are. 
+Finally, we decided to mannually check if we had any of the known vulnerable dependencies previously referenced. Since our project does not have an extensive list of dependencies, it was relatively easy to simply check if any of the packages linked to supply chain attacks were in our project. We found that none of them are. 
 
 ## Prevention
 
