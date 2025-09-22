@@ -1,3 +1,5 @@
+
+***
 ## ChatGPT/Claude/LLMs
 
 ### Controllers for APIs
@@ -65,51 +67,39 @@ We used Stack Overflow to troubleshoot specific Jest errors and validate fixes b
 
 ## npm Packages
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Package | Version | What it’s for
--- | -- | --
-@react-google-maps/api | ^2.20.7 | React bindings for Google Maps (maps, markers, info windows).
-@supabase/supabase-js | ^2.54.0 | Supabase client SDK (auth, database, storage).
-@testing-library/react | ^16.3.0 | React Testing Library (component tests). Usually a dev dependency.
-@testing-library/user-event | ^14.6.1 | Higher-level user interactions for tests. Usually a dev dependency.
-cors | ^2.8.5 | Express middleware to enable/limit Cross-Origin Resource Sharing.
-dotenv | ^17.2.1 | Loads environment variables from a .env file into process.env.
-express | ^5.1.0 | Web server / HTTP framework (Express 5).
+### Runtime dependencies
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Package               | Version  | Use         |
+| :-------------------- | :------- | :----------------------------- |
+| @react-google-maps/api| ^2.20.7  | React bindings for Google Maps.|
+| @supabase/supabase-js          |   ^2.54.0| Supabase client SDK.|
+| @testing-library/react    |  ^16.3.0| React Testing Library (components).|
+| cors |  ^2.8.5   | CORS middleware for Express. |
+| dotenv | ^17.2.1  | Load env vars from .env. |
+| express         | ^5.1.0 | Web server / HTTP framework. |
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Package | Version | What it’s for
--- | -- | --
-@babel/core | ^7.28.4 | Babel compiler core.
-@babel/preset-env | ^7.28.3 | Babel preset for modern JS targeting selected environments.
-@babel/preset-react | ^7.27.1 | Babel preset to transform JSX/React.
-@eslint/css | ^0.10.0 | ESLint rules/parser support for CSS files.
-@eslint/js | ^9.32.0 | Official ESLint config for JS rules.
-@testing-library/jest-dom | ^6.8.0 | Custom DOM matchers for Jest (e.g., toBeInTheDocument).
-babel-jest | ^30.1.2 | Lets Jest transform code with Babel.
-babel-plugin-transform-vite-meta-env | ^1.0.3 | Transforms import.meta.env in Babel (useful for tests outside Vite).
-concurrently | ^9.2.1 | Run multiple scripts at once (e.g., backend + Vite dev server).
-eslint | ^9.32.0 | Linter for JS/JSX.
-eslint-plugin-react | ^7.37.5 | React-specific ESLint rules.
-express | ^5.1.0 | Duplicate of runtime dep; normally keep only under dependencies.
-globals | ^16.3.0 | Shareable list of global variables for ESLint config.
-identity-obj-proxy | ^3.0.0 | Proxy for CSS Modules in Jest (so CSS imports don’t break tests).
-jest | ^30.1.1 | Test runner/framework.
-jest-environment-jsdom | ^30.1.2 | JSDOM environment for Jest (browser-like DOM in tests).
-nodemon | ^3.1.10 | Auto-restarts Node server on file changes (dev only).
-react-hot-toast | ^2.5.2 | Toast notifications for React. If used at runtime, move to dependencies.
-react-router-dom | ^7.7.1 | Client-side routing for React. If used at runtime, move to dependencies.
-supertest | ^7.1.4 | HTTP assertions for testing Express routes.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
+### Development dependencies
+| Package               | Version  | Use         |
+| :-------------------- | :------- | :----------------------------- |
+| @babel/core | ^7.28.4  | Babel compiler core. |
+| @babel/preset-env          |   ^7.28.3| Babel preset for targeting environments. |
+| @babel/preset-react    |  ^7.27.1| Babel preset for JSX/React.|
+| @eslint/css|  ^0.10.0   | ESLint rules/parser for CSS. |
+| @eslint/js | ^9.32.0  | Official ESLint JS rules config. |
+| @testing-library/jest-dom  | ^6.8.0 | Custom DOM matchers for Jest. |
+| babel-jest | ^30.1.2  | Use Babel to transform code in Jest. |
+| babel-plugin-transform-vite-meta-env         | ^1.0.3 | Transform import.meta.env for tests/builds. |
+| concurrently    |  ^9.2.1 | Run multiple npm scripts in parallel. |
+| eslint |  ^9.32.0   | JavaScript/JSX linter. |
+| eslint-plugin-react | ^7.37.5  | React-specific ESLint rules. |
+| express  | ^5.1.0 | Duplicate of runtime dep (listed for dev). |
+| globals | ^16.3.0 | Shared list of global variables for ESLint. |
+| identity-obj-proxy          |   ^3.0.0 | Proxy CSS Modules in Jest. |
+| jest    |  ^30.1.1 | Test runner/framework.|
+| jest-environment-jsdom|  ^30.1.2   | Browser-like DOM environment for Jest. |
+| nodemon | ^3.1.10  | Auto-restart Node on file changes. |
+| react-hot-toast  | ^2.5.2 | Toast notifications for React. |
+| react-router-dom | ^7.7.1  | Client-side routing for React. |
+| supertest  | ^7.1.4 | HTTP assertions for testing Express APIs. |
 
