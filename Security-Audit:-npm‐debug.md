@@ -110,3 +110,5 @@ In order to prevent the use of vulnerable packages, our team has decided to take
 * Npm audit is now configured in our package.json to run every single time the app is built. 
 
 * Developers will now reference the list of [vulnerable packages and dependencies](https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm) before installing new ones to ensure we are secure.
+
+* All developers on the team have been informed about phishing campaigns, including how attackers spoof npm domains (e.g., npmjs.help) to trick maintainers. We emphasize verifying official domains before entering credentials.
