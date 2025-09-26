@@ -1,4 +1,4 @@
-# Audit for packages affected by npm Supply-Chain attack
+# Audit for packages affected by tinycolor Supply-Chain attack
 
 **Current Status: No vulnerable packages used in our project.**
 
