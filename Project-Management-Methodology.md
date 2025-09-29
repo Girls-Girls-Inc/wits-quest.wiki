@@ -273,7 +273,7 @@ _Next_
 
 ## Sprint 3
 
-Sprint Planning (Sept 3, 2025)
+### Sprint Planning (Sept 3, 2025)
 
 Roles & admin: Scrum Masters = JD + Kayisha.
 Kayisha to add items to GitHub Project.
