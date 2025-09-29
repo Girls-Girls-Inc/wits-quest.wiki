@@ -4,7 +4,7 @@ We used a Google [form](https://docs.google.com/forms/d/e/1FAIpQLSdpNVwJkldfLiQ4
 
 ---
 
-## Summary (10 testers so far)
+## Summary (10 testers so far) - Sprint 2
 
 ### Highlights
 - Overall design, font, animations, and colour scheme praised; concept is appealing.
@@ -83,3 +83,102 @@ Fixed layout issues on the Quest Detail page.
 
 **After:**  
 ![After Quest Detail](https://github.com/user-attachments/assets/3793cb36-23a1-4961-ab1b-b01aec2e188f)
+
+
+## Summary (19 testers so far) - Sprint 3 
+
+Highlights
+
+Design, fonts, animations, and colour scheme continue to receive strong praise.
+
+Testers enjoyed the concept and found the interface appealing once understood.
+
+Core flows (quests, map, leaderboard, dashboard) work, but onboarding, mobile responsiveness, and state-sync issues surfaced.
+
+Key Issues by Area
+
+Auth / Sign-Up
+
+Strong request for a Logout button.
+
+Navigation & Mobile
+
+On 360×800, app is “extremely difficult to use”; UI elements misaligned and narrow (esp. profile edit form).
+
+On larger screens, nav icons (esp. Map) disappear off-screen.
+
+Quests creation page options not centrally aligned.
+
+Leaderboard tab not visible on some devices; mobile flow confusing without guidance.
+
+Profile
+
+Edit form too narrow; needs better layout.
+
+Leaderboard
+
+Scores not updating correctly.
+
+Refresh mechanism inconsistent (users request auto-refresh rather than manual).
+
+Admin / Dashboard / Map
+
+Admin page visible to non-admins.
+
+Map button doesn’t refresh; quests added don’t reflect across pages (state not synced — button remains active even after adding).
+
+Ongoing quests on dashboard slow to load.
+
+Rendering the map per quest flagged as costly — suggestion to render once and reuse coordinates.
+
+Home Page & Onboarding
+
+Users confused on first visit; request for:
+
+Clear value statement (“Find cool collectibles on campus and challenge your friends”).
+
+Step-by-step guide / onboarding tour with “Got it / Skip” options.
+
+Hint when no active quests: “Let’s get you started” → redirect to relevant page.
+
+Request for a small info/rules page.
+
+Security / Access Control
+
+Public access to API endpoints (e.g., /leaderboard) noted — testers unsure if intentional.
+
+Feature Requests
+
+PWA / downloadable app option.
+
+More varied nav icons.
+
+Cute loading animation instead of popup.
+
+Add avatars to leaderboard.
+
+Add “rules/guidelines” info page.
+
+# Feedback Implementation
+
+**Users**
+Users requested some form of loading animation.
+<img width="408" height="186" alt="image" src="https://github.com/user-attachments/assets/988c349d-8260-4ca3-83bb-592a10cd00db" />
+
+Mobile Responsiveness improved on almost all pages 
+<img width="624" height="864" alt="image" src="https://github.com/user-attachments/assets/edf9f8a0-b57d-443c-b652-ac3edb4e1cc6" />
+
+One User said that the constant popups for each page loading became annoying
+<img width="1914" height="477" alt="image" src="https://github.com/user-attachments/assets/13c16b60-b9b4-47cd-bb36-76fcbc452a98" />
+We removed them
+
+**Stakeholder**
+
+After hearing from the Stakeholder that he would prefer for all quests added using ThriftFinders API, to be checked for whether or not they are on campus. We implemented this change.
+
+<img width="971" height="626" alt="image" src="https://github.com/user-attachments/assets/a9762700-0c1d-4e04-a8c5-5c9495d24e37" />
+
+The Stakeholder made the suggestion that we do not use image uploading and instead implement quizzes in quests
+<img width="1271" height="775" alt="image" src="https://github.com/user-attachments/assets/bf567b10-56a5-42b8-9488-91d650c125b3" />
+
+
