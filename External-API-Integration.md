@@ -37,6 +37,10 @@ Docs on Collectibles API completed and sent to Muscle Mommies team as well as a 
 17 Sept - Continued to communicate with the Muscle Mommies group to ensure that the API was functional for them.
 <img width="1161" height="156" alt="image" src="https://github.com/user-attachments/assets/5d41cfc2-dc42-483a-b001-657dd9b3814b" />
 
+20 Sep - Debugging with Muscle Mommies
+![WhatsApp Image 2025-09-29 at 21 53 18_e96c54b9](https://github.com/user-attachments/assets/3e1a73a4-ff91-430d-8a36-6f01ef93c13a)
 
-
+# Our implementation
+<img width="1909" height="844" alt="image" src="https://github.com/user-attachments/assets/e3487798-94fd-487b-8a51-8dab60a2791c" />
+20th September, Girls' Girls have integrated with Muscle Mommies Thrift Stores API and it is fully functional on the Wits Campus Quest Site
 
