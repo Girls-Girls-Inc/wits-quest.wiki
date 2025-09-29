@@ -270,27 +270,6 @@ _Next_
 - Source a powerlines with sunset image for use as badge or banner.
 - PDF: “Interaction with Other Team” (includes meeting minutes + communication log).
 
-**Proof of feedback implementation**
-
-We moved the radius text on the maps page to the bottom as per request.
-
-*Before:*
-
-<img  src="https://github.com/user-attachments/assets/cce815ba-3acf-46c7-841a-3aa935f5913d" />
-
-*After:*
-
-<img  src="https://github.com/user-attachments/assets/9d0497a9-e655-45d8-9c0a-6aa204c8704a" />
-
-- We changed the profile page to match the UI suggestions made by stakeholder.
-
-*Before:*
-
-<img src="https://github.com/user-attachments/assets/a595362a-2fab-4313-a370-efece3d63469" />
-
-*After:*
-
-<img src="https://github.com/user-attachments/assets/7f4acdd3-b11f-468f-831c-9dd149adcd8b" />
 
 
 
