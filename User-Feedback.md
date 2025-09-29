@@ -162,6 +162,8 @@ Add “rules/guidelines” info page.
 # Feedback Implementation
 
 **Users**
+
+
 Users requested some form of loading animation.
 
 <img width="408" height="186" alt="image" src="https://github.com/user-attachments/assets/988c349d-8260-4ca3-83bb-592a10cd00db" />
