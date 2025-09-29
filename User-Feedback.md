@@ -84,6 +84,28 @@ Fixed layout issues on the Quest Detail page.
 **After:**  
 ![After Quest Detail](https://github.com/user-attachments/assets/3793cb36-23a1-4961-ab1b-b01aec2e188f)
 
+**Stakeholder: Proof of feedback implementation**
+
+We moved the radius text on the maps page to the bottom as per request.
+
+*Before:*
+
+<img  src="https://github.com/user-attachments/assets/cce815ba-3acf-46c7-841a-3aa935f5913d" />
+
+*After:*
+
+<img  src="https://github.com/user-attachments/assets/9d0497a9-e655-45d8-9c0a-6aa204c8704a" />
+
+- We changed the profile page to match the UI suggestions made by stakeholder.
+
+*Before:*
+
+<img src="https://github.com/user-attachments/assets/a595362a-2fab-4313-a370-efece3d63469" />
+
+*After:*
+
+<img src="https://github.com/user-attachments/assets/7f4acdd3-b11f-468f-831c-9dd149adcd8b" />
+
 
 ## Summary (19 testers so far) - Sprint 3 
 
@@ -175,7 +197,7 @@ One User said that the constant popups for each page loading became annoying
 <img width="1914" height="477" alt="image" src="https://github.com/user-attachments/assets/13c16b60-b9b4-47cd-bb36-76fcbc452a98" />
 We removed them
 
-**Stakeholder**
+**Stakeholder: Proof of feedback implementation**
 
 After hearing from the Stakeholder that he would prefer for all quests added using ThriftFinders API, to be checked for whether or not they are on campus. We implemented this change.
 
