@@ -7,7 +7,7 @@
 <img alt="supabase-schema-pnqidfbfwiwsieysgowz (2)" src="https://github.com/user-attachments/assets/bad355a2-e1d8-44b4-8710-7d763bcde88a" />
 <img  alt="supabase-schema-pnqidfbfwiwsieysgowz (3)" src="https://github.com/user-attachments/assets/43856f12-17e5-48bd-9a11-6387bce3b7e8" />
 
-
+---
 
 
 ## Overview
@@ -48,8 +48,6 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - `private_leaderboard_members.leaderboardId → private_leaderboards.id`  
 - `userData.userId → auth.users.id`
 
----
-
 #### Justification
 - 3NF with pragmatic edges: Core entities are cleanly normalized (Users, Quests, Collectibles, Locations) with relationship tables (userInventory, userQuests) to avoid duplication and enable analytics.
 
@@ -85,7 +83,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Future-proofing: imageUrl + free-text fields let you change art/wording without schema changes; easy to add rarity/tags later.
 
 - Performance: Frequently read, rarely written → simple PK (id) is fast; add index on name if you’ll search by name.
-
+---
 ### Table: `hunts`
 **Purpose:** Stores individual hunts/questions linked to quests.
 **Primary Key:** `id`
@@ -108,7 +106,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Sequencing & timing: timeLimit (per hunt) supports varied difficulty/time-boxed steps.
 
 - Clean FK: questId drives cascade (optional) and simplifies retrieval WHERE questId = ?.
-
+---
 ### Table: `quizzes`
 **Purpose:** Question bank for quests.  
 **Primary Key:** `id`
@@ -126,7 +124,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Flexibility: Supports both multiple-choice and text-based answers.  
 - Extensibility: JSONB for options allows rich question formats without schema changes.  
 
-
+---
 ### Table: `leaderboard`
 **Purpose:** Tracks user points and ranks per period.
 **Primary Key:** `(id, userId)`
@@ -143,7 +141,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 
 #### Justification
 - Temporal rankings: periodType + periodStart/periodEnd model weekly/monthly/yearly boards without new tables.
-
+---
 ### Table: `private_leaderboards`
 **Purpose:** Custom leaderboards with invite codes.  
 **Primary Key:** `id`
@@ -186,7 +184,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Historical integrity: `joinedAt` keeps a timeline of participation.  
 - Clean separation: Each membership links a single user to a specific leaderboard.  
 
-
+---
 ### Table: `locations`
 **Purpose:** Stores locations associated with quests.
 **Primary Key:** `id`
@@ -203,7 +201,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Geofencing-ready: Explicit latitude/longitude/radius fits point-in-circle checks on the client or via DB extensions.
 
 - Reusability: Multiple quests can share a location (campus landmarks) → reduces duplication.
-
+---
 ### Table: `quests`
 **Purpose:** Stores quests with optional location and collectible.
 **Primary Key:** `id`
@@ -224,7 +222,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 
 #### Justification
 - Composability: Optional collectibleId and locationId allow pure Q&A quests, location-only quests, or mixed hunts.
-
+---
 ### Table: `userData`
 **Purpose:** Stores additional user info including moderator status.
 **Primary Key:** `userId`
@@ -243,7 +241,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Authorization: isModerator is the keystone for RLS policies and admin UX toggles.
 
 - PII minimization: Only stores what you need (email for convenience); profile extras can be added safely over time.
-
+---
 ### Table: `userInventory`
 **Purpose:** Tracks collectibles earned by users.
 **Primary Key:** `id`
@@ -260,7 +258,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Event-style history: One row per award keeps an audit trail (earnedAt)—great for achievements, dispute resolution, analytics.
 
 - Integrity: FKs ensure only valid users/collectibles; consider a unique constraint on (userId, collectibleId) if each item should be unique (badges) rather than stackable (coins).
-
+---
 ### Table: `userQuests`
 **Purpose:** Tracks users’ quest progress.
 **Primary Key:** `id`
@@ -279,7 +277,7 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Progress tracking: Stores step, isComplete, completedAt—minimal but sufficient for UIs and analytics.
 
 - Multiplicity: Allows multiple users on the same quest; add unique (userId, questId) if only one active instance is allowed per user.
-
+---
 ### Table: `userHunts`
 **Purpose:** Tracks hunts a user participates in.  
 **Primary Key:** `id`
