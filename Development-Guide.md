@@ -34,6 +34,7 @@ Create a `.env` file in the `backend/` directory:
 SUPABASE_URL=<your Supabase URL>
 SUPABASE_SERVICE_ROLE_KEY=<your Supabase Anonymous Key>
 WEB_URL=http://localhost:3000
+SYSTEM_USER_ID=<your ThriftFinders Bearer Token>
 ```
 
 Your folder structure should look like this.
