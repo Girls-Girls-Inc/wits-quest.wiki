@@ -298,7 +298,7 @@ Document & link bugs to commits.
 
 Third-party docs: Google API, Codex, Lighthouse.
 
-Scrum 1 – 3 Sept
+**Scrum 1 – 3 Sept**
 
 Done
 
@@ -320,7 +320,7 @@ Clare + JD: Merge dev branch; continue frontend testing.
 
 Sephora: Debug RLS issue for “Make moderator.”
 
-Scrum 2 – 7 Sept
+**Scrum 2 – 7 Sept**
 
 Done
 
@@ -346,7 +346,7 @@ Sephora: Finish Hunts functionality.
 
 Kayisha: Fix Navbar + restyle dashboard.
 
-Scrum 3 – 12 Sept
+**Scrum 3 – 12 Sept**
 
 Done
 
@@ -370,7 +370,7 @@ Sephora: Finish hunts + tests.
 
 Kayisha: Dashboard styling + mobile fixes.
 
-Scrum 4 – 16 Sept
+**Scrum 4 – 16 Sept**
 
 Done
 
@@ -392,7 +392,7 @@ Clare: Debug API with Muscle Mommies; continue external API work.
 
 Sephora: Finish Hunts + resolve test errors.
 
-Scrum 5 – 18 Sept
+**Scrum 5 – 18 Sept**
 
 Done
 
@@ -412,7 +412,7 @@ JD: Finalize backend + create test files.
 
 Kayisha: Popup fixes + scaling.
 
-Scrum 6 – 21 Sept
+**Scrum 6 – 21 Sept**
 
 Done
 
@@ -453,6 +453,23 @@ NPM Debug + TinyColour dependencies reviewed.
 GitHub Security setup (Lily).
 
 Clare + JD to review dependency security.
+
+**Scrum 7 – 29 Sept**
+
+Done
+
+Overall testing coverage at ~80%.
+
+All core features implemented across frontend and backend.
+
+Documentation assignments made (security, APIs, testing, user guides).
+
+
+### Stakeholder Interaction
+
+We met with our stakeholder during every weekly SDP lab
+
+<img width="1246" height="537" alt="image" src="https://github.com/user-attachments/assets/eaf402d9-603c-4a48-b8ec-d5d73833ef25" />
 
 
 
