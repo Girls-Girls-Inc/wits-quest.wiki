@@ -2,44 +2,53 @@
 
 ## Entity-Relationship Diagram (ERD)
 
-<img src="https://github.com/user-attachments/assets/7d259e8d-1b8c-4c4a-aced-7cb8e051c733" />
+<img  alt="supabase-schema-pnqidfbfwiwsieysgowz" src="https://github.com/user-attachments/assets/d37135f1-b311-4cc9-8a7a-73e093d0e935" />
+<img  alt="supabase-schema-pnqidfbfwiwsieysgowz (1)" src="https://github.com/user-attachments/assets/44ecc181-c290-421c-95d2-892e0cda14cf" />
+<img alt="supabase-schema-pnqidfbfwiwsieysgowz (2)" src="https://github.com/user-attachments/assets/bad355a2-e1d8-44b4-8710-7d763bcde88a" />
+<img  alt="supabase-schema-pnqidfbfwiwsieysgowz (3)" src="https://github.com/user-attachments/assets/43856f12-17e5-48bd-9a11-6387bce3b7e8" />
 
 
-## Overview 
 
-The Wits Quest database is designed to support a **quest-based gamification system** for users, where users can participate in quests, earn collectibles, and track their progress and leaderboard rankings.
+
+## Overview
+
+The Wits Quest database is designed to support a **quest-based gamification system** where users can participate in quests, hunts, and quizzes, earn collectibles, join public or private leaderboards, and track their progress over time.
 
 ## Key Entities
 
-- **Users**: Tracked via `auth.users`, extended with `userData`, and linked to inventories and quests.
+- **Users**: Tracked via `auth.users`, extended with `userData`, and linked to inventories, quests, hunts, and leaderboards.
 - **Collectibles**: Items that can be earned or awarded to users.
-- **Quests**: Missions or challenges users can complete, linked to a collectible and a location.
-- **Hunts**: Specific tasks within quests, containing questions and answers.
+- **Quests**: Missions or challenges users can complete, linked optionally to a collectible, hunt, quiz, and location.
+- **Hunts**: Sub-tasks or riddles within quests.
+- **Quizzes**: Question banks supporting multiple-choice and text answers.
 - **User Inventory**: Tracks collectibles earned by each user.
 - **User Quests**: Tracks a user’s progress on quests.
-- **Leaderboard**: Maintains points and rankings per user for specific periods.
+- **User Hunts**: Tracks a user’s hunt participation with timing and completion.
+- **Leaderboards**: Maintain points and rankings per user for specific periods.
+- **Private Leaderboards**: User-created leaderboards with invite codes and member management.
 - **Locations**: Geographical points associated with quests.
+- **Backup Tables**: Historical copies of private leaderboards and members.
 
 ## Relationships
 
-- A **quest** has a designated **collectible** associated with it and occurs at a **location**.
-- A **hunt** belongs to a quest.
-- Users can **earn collectibles**, tracked in `userInventory`.
-- Users **participate in quests**, tracked in `userQuests`.
-- Points are aggregated in the **leaderboard** for users over periods.
-
-<br>
-
-- `quests.collectibleId → collectibles.id` 
-- `quests.createdBy → auth.users.id` 
-- `quests.locationId → locations.id` 
-- `hunts.questId → quests.id`
-- `userInventory.userId → auth.users.id`
-- `userInventory.collectibleId → collectibles.id`
-- `userQuests.userId → auth.users.id`
-- `userQuests.questId → quests.id`
-- `leaderboard.userId → auth.users.id`
+- `quests.collectibleId → collectibles.id`  
+- `quests.createdBy → auth.users.id`  
+- `quests.locationId → locations.id`  
+- `quests.huntId → hunts.id`  
+- `quests.quizId → quizzes.id`  
+- `userInventory.userId → auth.users.id`  
+- `userInventory.collectibleId → collectibles.id`  
+- `userQuests.userId → auth.users.id`  
+- `userQuests.questId → quests.id`  
+- `userHunts.userId → auth.users.id`  
+- `userHunts.huntId → hunts.id`  
+- `leaderboard.userId → auth.users.id`  
+- `private_leaderboards.ownerUserId → auth.users.id`  
+- `private_leaderboard_members.userId → auth.users.id`  
+- `private_leaderboard_members.leaderboardId → private_leaderboards.id`  
 - `userData.userId → auth.users.id`
+
+---
 
 #### Justification
 - 3NF with pragmatic edges: Core entities are cleanly normalized (Users, Quests, Collectibles, Locations) with relationship tables (userInventory, userQuests) to avoid duplication and enable analytics.
@@ -100,6 +109,24 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 
 - Clean FK: questId drives cascade (optional) and simplifies retrieval WHERE questId = ?.
 
+### Table: `quizzes`
+**Purpose:** Question bank for quests.  
+**Primary Key:** `id`
+
+| Column | Type | Description |
+|--------|------|-------------|
+| id | int | PK, auto sequence |
+| questionText | text | Question text |
+| questionType | text | Either `mcq` or `text` |
+| options | jsonb | MCQ options |
+| correctAnswer | text | Correct answer |
+
+#### Justification
+- Structured learning: Decouples questions into a reusable bank instead of embedding directly in quests.  
+- Flexibility: Supports both multiple-choice and text-based answers.  
+- Extensibility: JSONB for options allows rich question formats without schema changes.  
+
+
 ### Table: `leaderboard`
 **Purpose:** Tracks user points and ranks per period.
 **Primary Key:** `(id, userId)`
@@ -116,6 +143,49 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 
 #### Justification
 - Temporal rankings: periodType + periodStart/periodEnd model weekly/monthly/yearly boards without new tables.
+
+### Table: `private_leaderboards`
+**Purpose:** Custom leaderboards with invite codes.  
+**Primary Key:** `id`
+
+| Column | Type | Description |
+|--------|------|-------------|
+| id | uuid | PK, default gen_random_uuid() |
+| ownerUserId | uuid | FK → auth.users |
+| name | text | Leaderboard name |
+| inviteCode | text | Auto-generated short code |
+| description | text | Optional |
+| coverImage | text | Optional image |
+| periodType | text | e.g., weekly/monthly/yearly |
+| periodStart | timestamp with tz | Period start |
+| periodEnd | timestamp with tz | Period end |
+| isActive | boolean | Status |
+| createdAt | timestamp with tz | Creation time |
+
+#### Justification
+- Social gamification: Lets users create their own boards with friends/teams.  
+- Security: `inviteCode` prevents random access to leaderboards.  
+- Temporal competition: Same design as global leaderboard but scoped to a group.  
+
+---
+
+### Table: `private_leaderboard_members`
+**Purpose:** Membership of private leaderboards.  
+**Primary Key:** `id`
+
+| Column | Type | Description |
+|--------|------|-------------|
+| id | uuid | PK |
+| leaderboardId | uuid | FK → private_leaderboards |
+| userId | uuid | FK → auth.users |
+| role | text | Default: `member` |
+| joinedAt | timestamp with tz | When joined |
+
+#### Justification
+- Role management: Supports different permissions (`member`, `admin`, etc.).  
+- Historical integrity: `joinedAt` keeps a timeline of participation.  
+- Clean separation: Each membership links a single user to a specific leaderboard.  
+
 
 ### Table: `locations`
 **Purpose:** Stores locations associated with quests.
@@ -209,3 +279,24 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 - Progress tracking: Stores step, isComplete, completedAt—minimal but sufficient for UIs and analytics.
 
 - Multiplicity: Allows multiple users on the same quest; add unique (userId, questId) if only one active instance is allowed per user.
+
+### Table: `userHunts`
+**Purpose:** Tracks hunts a user participates in.  
+**Primary Key:** `id`
+
+| Column | Type | Description |
+|--------|------|-------------|
+| id | bigint | Identity PK |
+| userId | uuid | FK → auth.users |
+| huntId | bigint | FK → hunts |
+| startedAt | timestamp with tz | Start time |
+| timeLimit | int | Time limit |
+| isComplete | boolean | Default `false` |
+| completedAt | timestamp with tz | Completion time |
+| isActive | boolean | Default `false` |
+| closingAt | timestamp with tz | When closed |
+
+#### Justification
+- Time tracking: Supports countdown-based challenges (important for real hunts).  
+- Statefulness: Tracks active/complete status for gameplay logic.  
+- Analytics: Enables measurement of completion rates and time-to-complete metrics.  
