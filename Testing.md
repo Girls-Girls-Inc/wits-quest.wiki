@@ -1191,7 +1191,7 @@ If coverage drops below these thresholds, the CI build fails.
 Typical PR process:
 
 1. Developer pushes code to feature branch
-2. Opens PR against `develop` or `main`
+2. Opens PR against `dev`
 3. CI automatically runs tests
 4. Codecov comments with coverage report
 5. Code review happens
@@ -1239,24 +1239,6 @@ This section documents testing strategies we evaluated but didn't implement, and
 - When we have dedicated QA resources
 - If we experience bugs that unit tests can't catch
 
-**How to implement** (if needed):
-```javascript
-// Example Cypress test structure
-describe('Quest Completion Flow', () => {
-  it('allows user to complete a quest and earn points', () => {
-    cy.visit('/login');
-    cy.get('[data-testid="email"]').type('user@example.com');
-    cy.get('[data-testid="password"]').type('password123');
-    cy.get('[data-testid="login-btn"]').click();
-    
-    cy.visit('/quests');
-    cy.get('[data-testid="quest-1"]').click();
-    cy.get('[data-testid="complete-quest"]').click();
-    
-    cy.contains('Quest completed!').should('be.visible');
-    cy.get('[data-testid="user-points"]').should('contain', '100');
-  });
-});
 ```
 
 ### 8.2 Visual Regression Testing
@@ -1276,47 +1258,6 @@ describe('Quest Completion Flow', () => {
 - When working with remote designers who can't review every PR
 - If we experience frequent CSS regression bugs
 
-**Example implementation**:
-```javascript
-// Example Percy test
-import percySnapshot from '@percy/playwright';
-
-test('Homepage renders correctly', async ({ page }) => {
-  await page.goto('http://localhost:3000');
-  await percySnapshot(page, 'Homepage');
-});
-```
-
-### 8.3 Contract Testing
-
-**Tools considered**: Pact, Spring Cloud Contract
-
-**What it is**: Testing the contract/interface between frontend and backend APIs.
-
-**Why we didn't implement it:**
-- **Single team owns both** – Frontend and backend developed together
-- **API changes are coordinated** – No separate teams that could break contracts
-- **Supabase mocking provides coverage** – Our mocked Supabase client tests API contracts
-- **Supertest covers integration** – Route tests verify request/response contracts
-
-**When we might add it:**
-- If we split into separate frontend/backend teams
-- When we expose public APIs for third-party integrations
-- If we adopt microservices architecture
-
-**Example implementation**:
-```javascript
-// Example Pact test (provider side)
-const { Verifier } = require('@pact-foundation/pact');
-
-describe('Pact Verification', () => {
-  it('validates the expectations of UserService', () => {
-    return new Verifier({
-      providerBaseUrl: 'http://localhost:3001',
-      pactUrls: ['./pacts/user-frontend-user-service.json'],
-    }).verifyProvider();
-  });
-});
 ```
 
 ### 8.4 Performance Testing
@@ -1337,92 +1278,6 @@ describe('Pact Verification', () => {
 - Before marketing campaigns that might spike traffic
 - When planning infrastructure scaling
 
-**Example implementation**:
-```javascript
-// Example k6 load test
-import http from 'k6/http';
-import { check, sleep } from 'k6';
-
-export let options = {
-  vus: 100, // 100 virtual users
-  duration: '30s',
-};
-
-export default function () {
-  let res = http.get('http://localhost:3001/api/quests');
-  check(res, {
-    'status is 200': (r) => r.status === 200,
-    'response time < 500ms': (r) => r.timings.duration < 500,
-  });
-  sleep(1);
-}
-```
-
-### 8.5 Mutation Testing
-
-**Tools considered**: Stryker, PIT
-
-**What it is**: Testing the tests by introducing bugs to verify tests catch them.
-
-**Why we didn't implement it:**
-- **Coverage metrics sufficient** – Currently at 95%+ coverage provides confidence
-- **Very slow** – Mutation testing can take 10-100x longer than regular tests
-- **Diminishing returns** – Good test practices catch most issues
-- **Not a priority** – Better to focus on feature tests than meta-testing
-
-**When we might add it:**
-- For critical security modules (authentication, authorization)
-- For financial calculations or other high-risk code
-- When we have time for code quality initiatives
-- If we struggle with tests not catching bugs
-
-**Example implementation**:
-```javascript
-// stryker.conf.js
-module.exports = {
-  mutator: "javascript",
-  packageManager: "npm",
-  testRunner: "jest",
-  coverageAnalysis: "perTest",
-  mutate: [
-    "backend/controllers/**/*.js",
-    "!**/*.test.js"
-  ]
-};
-```
-
-### 8.6 Snapshot Testing (Limited Use)
-
-**What it is**: Jest snapshots that capture component output and detect changes.
-
-**Why we use it sparingly:**
-- **Difficult to review** – Large snapshot diffs are hard to understand in PRs
-- **Encourages lazy testing** – Developers just update snapshots without thinking
-- **Brittle** – Small changes break many snapshots
-- **Poor error messages** – Doesn't tell you what's actually wrong
-
-**Where we DO use it:**
-- Testing error messages (small, stable strings)
-- Testing API response shapes (structure, not specific values)
-- Testing configuration objects
-
-**Where we DON'T use it:**
-- Full React component trees
-- HTML output
-- Anything with dynamic data (timestamps, IDs)
-
-```javascript
-// Good snapshot use
-it('formats error message correctly', () => {
-  const error = formatError({ code: 'INVALID_TOKEN' });
-  expect(error).toMatchSnapshot();
-});
-
-// Bad snapshot use (avoid this)
-it('renders UserProfile correctly', () => {
-  const { container } = render(<UserProfile user={user} />);
-  expect(container).toMatchSnapshot(); // ❌ Too brittle
-});
 ```
 
 ---
