@@ -36,22 +36,43 @@ We already use these choices across the repo. This guide standardises configurat
 
 ## 2) Project conventions
 
-**Folders**
+### 2.1 Folder Structure
 
 ```
 frontend/src/tests/**        # frontend tests (React/RTL)
-backend/tests/**             # backend tests (routes/models/controllers)
+backend/tests/**             # backend tests (routes/models/controllers/middleware)
 ```
 
-**Naming**
+We test the following modules:
+- `backend/controllers` - business logic layer
+- `backend/models` - database interaction layer
+- `backend/middleware` - authentication, validation, error handling
+- `backend/routes` - HTTP routing and request handling
+- `backend/supabase` (covered implicitly across other tests)
+- `frontend/src/components` - reusable UI components
+- `frontend/src/pages` - page-level components
 
-* Test files use: `*.test.js` / `*.test.jsx` alongside or under `/tests/`.
-* Prefer one describe‑block per unit/feature; small, focused `it(...)` cases.
+### 2.2 Naming Conventions
 
-**Environments**
+- Test files use: `*.test.js` / `*.test.jsx` alongside or under `/tests/`
+- Prefer one `describe` block per unit/feature; small, focused `it(...)` cases
+- Test names should describe behavior, not implementation:
+  - ✅ `'returns 401 when Authorization header is missing'`
+  - ❌ `'test auth function'`
 
-* Frontend/component tests: `/** @jest-environment jsdom */` (top of file)
-* Backend/node tests: default `node` environment
+### 2.3 Test Environment
+
+Our project uses **jsdom as the default environment** for all tests. This means:
+- Frontend component tests work out of the box
+- Backend tests also run in jsdom (they don't need browser APIs)
+- No need for per-file environment pragmas in most cases
+
+If you need Node environment specifically, add to top of test file:
+```javascript
+/**
+ * @jest-environment node
+ */
+```
 
 ---
 
