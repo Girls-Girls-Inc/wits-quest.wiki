@@ -206,7 +206,7 @@ Many users asked for some kind of explanation about how to use the app
 
 After hearing from the Stakeholder that he would prefer for all quests added using ThriftFinders API, to be checked for whether or not they are on campus. We implemented this change.
 
-<img width="971" height="626" alt="image" src="https://github.com/user-attachments/assets/a9762700-0c1d-4e04-a8c5-5c9495d24e37" />
+<img alt="image" src="https://github.com/user-attachments/assets/a9762700-0c1d-4e04-a8c5-5c9495d24e37" />
 
 The Stakeholder made the suggestion that we do not use image uploading and instead implement quizzes in quests
 <img width="1271" height="775" alt="image" src="https://github.com/user-attachments/assets/bf567b10-56a5-42b8-9488-91d650c125b3" />
