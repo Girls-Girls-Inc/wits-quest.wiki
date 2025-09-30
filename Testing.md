@@ -1076,46 +1076,81 @@ Tests run automatically in our continuous integration pipeline on every:
 
 ### 7.2 GitHub Actions Workflow
 
-Our typical workflow (`.github/workflows/test.yml`):
+Our typical workflow (`.github/workflows/codecov.yml`):
 
 ```yaml
-name: Tests
+name: Run Tests and Upload Coverage
 
 on:
   push:
-    branches: [main, develop]
+    branches: [ dev ]
   pull_request:
-    branches: [main, develop]
+    branches: [ dev ]
 
 jobs:
   test:
     runs-on: ubuntu-latest
     
+    # Add environment variables for testing
+    env:
+      NODE_ENV: test
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL || 'https://fake-supabase-url.supabase.co' }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY || 'fake-service-role-key' }}
+      SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY || 'fake-anon-key' }}
+
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
-      
-      - name: Setup Node.js
-        uses: actions/setup-node@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
-          node-version: '18'
-          cache: 'npm'
-      
-      - name: Install dependencies
-        run: npm ci
-      
-      - name: Run tests
-        run: npm test
-      
-      - name: Generate coverage report
-        run: npm run test:coverage
-      
-      - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v3
+          # important: fetch full history so Codecov can find the base commit
+          fetch-depth: 0
+          # keep credentials so uploads using secrets work if needed
+          persist-credentials: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          files: ./coverage/coverage-final.json
+          node-version: '20'
+
+      - name: Install all dependencies (root, frontend, backend)
+        run: |
+          rm -rf node_modules
+          npm install
+          cd frontend && npm install
+          cd ../backend && npm install
+
+      - name: Run tests with coverage
+        run: |
+          echo "Starting tests with coverage..."
+          npx jest --coverage --verbose --forceExit --detectOpenHandles
+          echo "Tests completed"
+        continue-on-error: true
+
+      - name: List coverage files (debug)
+        run: |
+          echo "Coverage directory contents:"
+          ls -la coverage/ || echo "No coverage directory found"
+          echo "=== First 50 lines of lcov.info ==="
+          head -50 coverage/lcov.info || echo "No lcov.info found"
+          echo "=== Checking components coverage ==="
+          grep -A 10 -B 2 "frontend/src/components" coverage/lcov.info || echo "components not found"
+          echo "=== Checking pages coverage ==="
+          grep -A 10 -B 2 "frontend/src/pages" coverage/lcov.info || echo "pages not found"
+          echo "=== Total lines in lcov.info ==="
+          wc -l coverage/lcov.info || echo "Could not count lines"
+
+      - name: Upload coverage reports to Codecov
+        if: always()
+        uses: codecov/codecov-action@v5
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          file: ./coverage/lcov.info
           flags: unittests
-          name: codecov-umbrella
+          verbose: true
+          fail_ci_if_error: false
+          override_branch: dev
+          override_commit: ${{ github.sha }}
+          override_pr: ${{ github.event.number }}
 ```
 
 ### 7.3 What Happens in CI
