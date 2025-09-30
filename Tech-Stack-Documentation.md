@@ -35,10 +35,14 @@
 
 ## **Testing:** Jest, Babel, Codecov
 
-* We chose Jest as our testing framework because it is lightweight, fast, and works well with JavaScript projects. We also chose it, due to our familiarity with it, having used it last semester. Jest's built-in features (mocking, snapshot testing, and coverage reports) make it well-suited for frontend/backend testing. Unit tests are easy to write, and integration tests for Supabase APIs ensure project stability.
+* We chose **Jest** as our testing framework because it is lightweight, fast, and works well with JavaScript projects. We also chose it, due to our familiarity with it, having used it last semester. Jest's built-in features (mocking, snapshot testing, and coverage reports) make it well-suited for frontend/backend testing. Unit tests are easy to write, and integration tests for Supabase APIs ensure project stability.
+Tests run in a jsdom environment by default for React components, and we centralise common shims / mocks and test setup in `jest.setup.js` / `setupFilesAfterEnv` when needed.
 
-* We chose Babel (via babel-jest) since our project uses JSX. It helps us transform our code into a format Jest can execute. This ensures that there is full compatibility across our React frontend and Node.js backend. 
+* We chose **Babel** (via babel-jest) since our project uses JSX. It helps us transform our code into a format Jest can execute. This ensures that there is full compatibility across our React frontend and Node.js backend. 
+Our `jest.config.js` includes a `transform` entry (for example: `transform: { "^.+\.(js|jsx)$": "babel-jest" }`) so JSX / ESNext is handled consistently (see Automatec Testing docs for an example).
 
-* We use Codecov for coverage reporting. A Codecov badge with our live testing percentage is also embedded on our README.md. Codecov integrates directly with our DevOps, automatically generating detailed coverage reports on each pull request. It helps us identify untested areas of the codebase, and ensure quality is maintained before merging changes.
+* We use **Codecov** for coverage reporting. A Codecov badge with our live testing percentage is also embedded on our `README.md`. Codecov integrates directly with our DevOps, automatically generating detailed coverage reports on each pull request. It helps us identify untested areas of the codebase, and ensure quality is maintained before merging changes.
+CI runs Jest with `--coverage`, collects `coverage/lcov.info` and uploads it to Codecov; we also enforce coverage thresholds in CI so merges don’t reduce coverage (project-recommended targets vs. CI minimums can be configured there).
 
 * For React components, we also use React Testing Library with Jest, which emphasizes testing through user interactions and accessibility queries rather than implementation details.
+We use `@testing-library/jest-dom` matchers and `userEvent` for realistic interactions, preferring semantic queries like `getByRole` / `getByLabelText` to keep tests resilient to refactors.
