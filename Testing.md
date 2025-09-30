@@ -486,6 +486,8 @@ Current coverage (as of last update):
 - `backend/middleware`: 100% (91.66% branches)
 - `backend/models`: 97.82%
 - `backend/routes`: 100%
+- `frontend/src/components`: 100%
+- `frontend/src/pages`: 82%
 
 
 ---
@@ -1034,15 +1036,424 @@ describe('collectiblesRoutes', () => {
 
 ### 6.3 Frontend Testing Patterns
 
-*(To be added with frontend examples - placeholder for React component and page testing patterns using React Testing Library)*
+Frontend tests use React Testing Library (RTL) to test components from a user's perspective. We test behavior, not implementation details.
 
-**Common patterns to include:**
-- Component rendering and user interactions
-- Form submissions and validation
-- API calls and loading states
-- Error handling and edge cases
-- Routing and navigation
-- Context providers and hooks
+#### 6.3.1 Testing React Components
+
+**Pattern**: Test user interactions, rendering logic, and accessibility.
+
+**File location**: `frontend/src/tests/components/[ComponentName].test.jsx`
+
+```javascript
+// frontend/src/tests/components/IconButton.test.jsx
+
+/** @jest-environment jsdom */
+import "@testing-library/jest-dom";
+import React from "react";
+import { render, screen, fireEvent } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+
+// Mock react-router-dom to control navigation behavior
+const mockNavigate = jest.fn();
+jest.mock("react-router-dom", () => {
+  const React = require("react");
+  return {
+    Link: ({ to, children, ...rest }) =>
+      React.createElement("a", { href: to, ...rest }, children),
+    useLocation: () => ({ pathname: "/dashboard" }),
+    useNavigate: () => mockNavigate,
+  };
+});
+
+// Mock CSS imports
+jest.mock("../../styles/button.css", () => ({}));
+
+const IconButton = require("../../components/IconButton").default;
+
+describe("IconButton", () => {
+  it("renders a Link when no onClick", () => {
+    render(<IconButton label="Go Home" route="/home" />);
+    const link = screen.getByRole("link", { name: /go home/i });
+    expect(link).toHaveAttribute("href", "/home");
+    expect(link).toHaveClass("icon-button");
+  });
+
+  it("renders a button with type submit and triggers onClick", async () => {
+    const onClick = jest.fn();
+    render(<IconButton label="Submit" type="submit" onClick={onClick} />);
+    const btn = screen.getByRole("button", { name: /submit/i });
+    expect(btn).toHaveAttribute("type", "submit");
+    await userEvent.click(btn);
+    expect(onClick).toHaveBeenCalledTimes(1);
+  });
+
+  it("renders icon when provided", () => {
+    render(<IconButton label="With Icon" icon="star" />);
+    expect(screen.getByText("star")).toBeInTheDocument();
+    expect(screen.getByText(/with icon/i)).toBeInTheDocument();
+  });
+
+  it("renders Link with target when provided", () => {
+    render(<IconButton label="New Tab" route="/about" target="_blank" />);
+    const link = screen.getByRole("link", { name: /new tab/i });
+    expect(link).toHaveAttribute("target", "_blank");
+  });
+
+  it("renders disabled button correctly", () => {
+    render(<IconButton label="Disabled Btn" onClick={() => {}} disabled />);
+    const btn = screen.getByRole("button", { name: /disabled btn/i });
+    expect(btn).toBeDisabled();
+    expect(btn).toHaveStyle("pointer-events: none");
+  });
+
+  it("renders disabled Link and prevents navigation", () => {
+    render(<IconButton label="Disabled Link" route="/blocked" disabled />);
+    const link = screen.getByRole("link", { name: /disabled link/i });
+
+    expect(link).toHaveAttribute("aria-disabled", "true");
+    expect(link).toHaveAttribute("tabindex", "-1");
+    expect(link).toHaveStyle("pointer-events: none");
+
+    const spy = jest.spyOn(Event.prototype, "preventDefault");
+    fireEvent.click(link);
+    expect(spy).toHaveBeenCalled();
+    spy.mockRestore();
+  });
+});
+```
+
+**Key points for component testing:**
+- **Use semantic queries**: `getByRole`, `getByLabelText`, `getByPlaceholderText` (prefer over `getByTestId`)
+- **Test accessibility**: Check ARIA attributes, disabled states, keyboard navigation
+- **Mock external dependencies**: Router, CSS, external libraries
+- **Test conditional rendering**: Different props should render different elements
+- **Test user interactions**: Clicks, typing, form submissions
+- **Use `userEvent` over `fireEvent`**: More realistic user interactions
+- **Test all prop variants**: Required props, optional props, edge cases
+- **Verify CSS classes and styles**: When styling affects behavior
+- **Mock preventDefault**: When testing disabled links or buttons
+
+#### 6.3.2 Testing Page Components
+
+**Pattern**: Test authentication flows, loading states, form validation, and navigation.
+
+**File location**: `frontend/src/tests/pages/[pageName].test.jsx`
+
+```javascript
+// frontend/src/tests/pages/passwordReset.test.jsx
+
+import React from "react";
+import { render, screen, fireEvent, waitFor } from "@testing-library/react";
+import PasswordReset from "../../pages/passwordReset";
+import supabase from "../../supabase/supabaseClient";
+import toast from "react-hot-toast";
+import { MemoryRouter, Route, Routes } from "react-router-dom";
+
+// Mock supabase client as ES module default export
+jest.mock("../../supabase/supabaseClient", () => ({
+  __esModule: true,
+  default: {
+    auth: {
+      getUser: jest.fn(),
+      updateUser: jest.fn(),
+    },
+  },
+}));
+
+// Mock react-hot-toast with default and Toaster
+jest.mock("react-hot-toast", () => ({
+  __esModule: true,
+  default: {
+    loading: jest.fn(),
+    success: jest.fn(),
+    error: jest.fn(),
+    dismiss: jest.fn(),
+  },
+  Toaster: () => <div data-testid="toaster" />,
+}));
+
+const mockedSupabase = supabase;
+
+describe("PasswordReset", () => {
+  beforeEach(() => {
+    jest.clearAllMocks();
+  });
+
+  it("renders loading initially", () => {
+    mockedSupabase.auth.getUser.mockResolvedValue({
+      data: { user: { aud: "authenticated" } },
+      error: null,
+    });
+
+    render(
+      <MemoryRouter>
+        <PasswordReset />
+      </MemoryRouter>
+    );
+
+    // Initial synchronous render shows loading before useEffect completes
+    expect(screen.getByText(/loading/i)).toBeInTheDocument();
+  });
+
+  it("redirects if user is not authenticated", async () => {
+    // Return null user (not authenticated)
+    mockedSupabase.auth.getUser.mockResolvedValue({ 
+      data: { user: null }, 
+      error: null 
+    });
+
+    render(
+      <MemoryRouter>
+        <PasswordReset />
+      </MemoryRouter>
+    );
+
+    await waitFor(() => {
+      expect(mockedSupabase.auth.getUser).toHaveBeenCalled();
+    });
+  });
+
+  it("shows validation toast for weak password", async () => {
+    mockedSupabase.auth.getUser.mockResolvedValue({
+      data: { user: { aud: "authenticated" } },
+      error: null,
+    });
+
+    render(
+      <MemoryRouter>
+        <PasswordReset />
+      </MemoryRouter>
+    );
+
+    // Wait until loading disappears and form is present
+    await waitFor(() => 
+      expect(screen.queryByText(/loading/i)).not.toBeInTheDocument()
+    );
+
+    const passwordInput = screen.getByPlaceholderText("New Password");
+    fireEvent.change(passwordInput, { target: { value: "weak" } });
+
+    await waitFor(() => {
+      expect(toast.loading).toHaveBeenCalled();
+    });
+  });
+
+  it("enables submit when password is valid", async () => {
+    mockedSupabase.auth.getUser.mockResolvedValue({
+      data: { user: { aud: "authenticated" } },
+      error: null,
+    });
+
+    render(
+      <MemoryRouter>
+        <PasswordReset />
+      </MemoryRouter>
+    );
+
+    await waitFor(() => 
+      expect(screen.queryByText(/loading/i)).not.toBeInTheDocument()
+    );
+
+    const passwordInput = screen.getByPlaceholderText("New Password");
+    const submitButton = screen.getByRole("button", { name: /reset password/i });
+
+    // Weak password disables button
+    fireEvent.change(passwordInput, { target: { value: "weak" } });
+    expect(submitButton).toBeDisabled();
+
+    // Strong password enables button
+    fireEvent.change(passwordInput, { target: { value: "Str0ngP@ssword" } });
+    await waitFor(() => {
+      expect(submitButton).not.toBeDisabled();
+    });
+  });
+
+  it("resets password successfully", async () => {
+    mockedSupabase.auth.getUser.mockResolvedValue({
+      data: { user: { aud: "authenticated" } },
+      error: null,
+    });
+    mockedSupabase.auth.updateUser.mockResolvedValue({ error: null });
+
+    render(
+      <MemoryRouter>
+        <Routes>
+          <Route path="*" element={<PasswordReset />} />
+        </Routes>
+      </MemoryRouter>
+    );
+
+    await waitFor(() => 
+      expect(screen.queryByText(/loading/i)).not.toBeInTheDocument()
+    );
+
+    const passwordInput = screen.getByPlaceholderText("New Password");
+    const submitButton = screen.getByRole("button", { name: /reset password/i });
+
+    fireEvent.change(passwordInput, { target: { value: "Str0ngP@ssword" } });
+    fireEvent.click(submitButton);
+
+    await waitFor(() => {
+      expect(mockedSupabase.auth.updateUser).toHaveBeenCalledWith({ 
+        password: "Str0ngP@ssword" 
+      });
+      expect(toast.success).toHaveBeenCalledWith(
+        "Password has been reset successfully!"
+      );
+    });
+  });
+
+  it("shows error if supabase update fails", async () => {
+    mockedSupabase.auth.getUser.mockResolvedValue({
+      data: { user: { aud: "authenticated" } },
+      error: null,
+    });
+    mockedSupabase.auth.updateUser.mockResolvedValue({ 
+      error: { message: "Update failed" } 
+    });
+
+    render(
+      <MemoryRouter>
+        <PasswordReset />
+      </MemoryRouter>
+    );
+
+    await waitFor(() => 
+      expect(screen.queryByText(/loading/i)).not.toBeInTheDocument()
+    );
+
+    const passwordInput = screen.getByPlaceholderText("New Password");
+    const submitButton = screen.getByRole("button", { name: /reset password/i });
+
+    fireEvent.change(passwordInput, { target: { value: "Str0ngP@ssword" } });
+    fireEvent.click(submitButton);
+
+    await waitFor(() => {
+      expect(toast.error).toHaveBeenCalledWith("Update failed");
+    });
+  });
+});
+```
+
+**Key points for page testing:**
+- **Wrap with MemoryRouter**: Pages use routing, need Router context
+- **Test loading states**: Initial render vs. after data loads
+- **Test authentication flows**: Logged in vs. logged out behavior
+- **Use `waitFor` for async**: Don't assert immediately after state changes
+- **Test form validation**: Invalid input, valid input, edge cases
+- **Test API calls**: Mock Supabase/fetch, verify calls made correctly
+- **Test success and error paths**: Both happy path and failures
+- **Mock toast notifications**: Verify user feedback is shown
+- **Use `queryBy` for absence checks**: `queryByText` returns null (not error)
+- **Test button enable/disable**: Based on form validity
+
+#### 6.3.3 Common Frontend Testing Patterns
+
+##### Testing Forms
+
+```javascript
+it("validates email format", async () => {
+  render(<LoginForm />);
+  
+  const emailInput = screen.getByLabelText(/email/i);
+  const submitButton = screen.getByRole("button", { name: /submit/i });
+
+  // Invalid email
+  fireEvent.change(emailInput, { target: { value: "notanemail" } });
+  fireEvent.click(submitButton);
+  
+  await waitFor(() => {
+    expect(screen.getByText(/invalid email/i)).toBeInTheDocument();
+  });
+
+  // Valid email
+  fireEvent.change(emailInput, { target: { value: "user@example.com" } });
+  await waitFor(() => {
+    expect(screen.queryByText(/invalid email/i)).not.toBeInTheDocument();
+  });
+});
+```
+
+##### Testing Conditional Rendering
+
+```javascript
+it("shows admin panel only for admin users", () => {
+  const adminUser = { role: "admin" };
+  const regularUser = { role: "user" };
+
+  const { rerender } = render(<Dashboard user={adminUser} />);
+  expect(screen.getByText(/admin panel/i)).toBeInTheDocument();
+
+  rerender(<Dashboard user={regularUser} />);
+  expect(screen.queryByText(/admin panel/i)).not.toBeInTheDocument();
+});
+```
+
+##### Testing API Loading States
+
+```javascript
+it("shows loading spinner while fetching data", async () => {
+  global.fetch = jest.fn(() => 
+    new Promise(resolve => setTimeout(() => 
+      resolve({ json: () => Promise.resolve([]) }), 100
+    ))
+  );
+
+  render(<DataList />);
+
+  // Loading state
+  expect(screen.getByRole("status")).toBeInTheDocument();
+
+  // Wait for data to load
+  await waitFor(() => {
+    expect(screen.queryByRole("status")).not.toBeInTheDocument();
+  });
+});
+```
+
+##### Testing User Interactions
+
+```javascript
+it("toggles visibility when button clicked", async () => {
+  render(<ExpandableSection />);
+  
+  const toggleButton = screen.getByRole("button", { name: /show more/i });
+  
+  // Initially hidden
+  expect(screen.queryByText(/hidden content/i)).not.toBeInTheDocument();
+  
+  // Click to show
+  await userEvent.click(toggleButton);
+  expect(screen.getByText(/hidden content/i)).toBeInTheDocument();
+  
+  // Click to hide
+  await userEvent.click(toggleButton);
+  expect(screen.queryByText(/hidden content/i)).not.toBeInTheDocument();
+});
+```
+
+##### Testing Error Boundaries
+
+```javascript
+it("catches and displays errors", () => {
+  const ThrowError = () => {
+    throw new Error("Test error");
+  };
+
+  // Suppress console.error for this test
+  const spy = jest.spyOn(console, "error").mockImplementation(() => {});
+
+  render(
+    <ErrorBoundary>
+      <ThrowError />
+    </ErrorBoundary>
+  );
+
+  expect(screen.getByText(/something went wrong/i)).toBeInTheDocument();
+  
+  spy.mockRestore();
+});
+```
 
 ### 6.4 Checklist for Adding Tests
 
@@ -1165,12 +1576,12 @@ jobs:
 ### 7.4 Coverage Requirements
 
 Our CI enforces coverage thresholds:
-- **Statements**: 90% minimum
-- **Branches**: 85% minimum  
-- **Functions**: 90% minimum
-- **Lines**: 90% minimum
+- **Statements**: 80% minimum
+- **Branches**: 80% minimum  
+- **Functions**: 80% minimum
+- **Lines**: 80% minimum
 
-If coverage drops below these thresholds, the CI build fails.
+If coverage drops below all these thresholds, the CI build fails.
 
 ### 7.5 Codecov Integration
 
@@ -1239,8 +1650,6 @@ This section documents testing strategies we evaluated but didn't implement, and
 - When we have dedicated QA resources
 - If we experience bugs that unit tests can't catch
 
-```
-
 ### 8.2 Visual Regression Testing
 
 **Tools considered**: Percy, Chromatic, BackstopJS
@@ -1258,9 +1667,7 @@ This section documents testing strategies we evaluated but didn't implement, and
 - When working with remote designers who can't review every PR
 - If we experience frequent CSS regression bugs
 
-```
-
-### 8.4 Performance Testing
+### 8.3 Performance Testing
 
 **Tools considered**: k6, Artillery, Apache JMeter
 
@@ -1277,8 +1684,6 @@ This section documents testing strategies we evaluated but didn't implement, and
 - If users report slow response times
 - Before marketing campaigns that might spike traffic
 - When planning infrastructure scaling
-
-```
 
 ---
 
