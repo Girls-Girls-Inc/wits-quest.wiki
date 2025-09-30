@@ -30,7 +30,7 @@ Meeting with both teams held on Aug 27 at 8PM
 
 [Muscle Mommies External API Doc](https://tino-ryan.github.io/Muscle-mommies/api_documentation/)
 
-<img width="765" height="217" alt="image" src="https://github.com/user-attachments/assets/51b994ec-6732-4e0d-a82a-4571aa4a9dcd" />
+<img  alt="image" src="https://github.com/user-attachments/assets/51b994ec-6732-4e0d-a82a-4571aa4a9dcd" />
 
 ## 17 Sep
 - Continued to communicate with the Muscle Mommies group to ensure that the API was functional for them.
@@ -49,4 +49,5 @@ The integration is now fully functional and supports real-time thrift store ques
 - With a custom Badge
 <img alt="image" src="https://github.com/user-attachments/assets/e9cc5004-bf5c-4597-908e-5aed5be1f2bb" />
 
-
+## Their Implementation
+![WhatsApp Image 2025-09-30 at 14 50 05_5c83017e](https://github.com/user-attachments/assets/ad3447c4-295d-4a64-bdfd-7aeb63ed63e9)
