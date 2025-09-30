@@ -1,6 +1,20 @@
 # Process
 
-This document explains **how we test** the project (frontend & backend), **how to run the automated test suite**, and **how to add new tests**.
+This document explains how we test the project (frontend & backend), how to run the automated test suite, and how to add new tests.
+
+---
+
+## Table of Contents
+
+1. [Stack at a Glance](#1-stack-at-a-glance)
+2. [Project Conventions](#2-project-conventions)
+3. [Jest Configuration](#3-jest-configuration)
+4. [Common Test Helpers & Patterns](#4-common-test-helpers--patterns)
+5. [How to Run Tests](#5-how-to-run-tests)
+6. [How to Add Tests](#6-how-to-add-tests)
+7. [How Tests Are Automatically Run](#7-how-tests-are-automatically-run)
+8. [Testing Approaches We Considered](#8-testing-approaches-we-considered)
+9. [Troubleshooting](#9-troubleshooting)
 
 ---
 
@@ -9,9 +23,12 @@ This document explains **how we test** the project (frontend & backend), **how t
 * **Jest** – test runner for both frontend and backend.
 * **React Testing Library (RTL)** – user‑centric React tests.
 * **babel‑jest** – transforms JSX/ESNext for Jest.
-* **jsdom** – browser‑like DOM for component tests.
+* **jsdom** – browser‑like DOM for component tests (default environment).
 * **Codecov** – coverage reporting for PRs and the README badge.
 * **Supabase** – mocked in tests; integration tests run via API contracts.
+* **supertest** - HTTP assertions for route testing
+* **identity-obj-proxy** - mocks CSS imports
+* **dotenv** - loads backend environment variables for tests
 
 We already use these choices across the repo. This guide standardises configuration and usage.
 
