@@ -1,6 +1,6 @@
 # Process
 
-This document explains **how we test** the project (frontend & backend), and **how to run the automated test suite**.
+This document explains **how we test** the project (frontend & backend), **how to run the automated test suite**, and **how to add new tests**.
 
 ---
 
