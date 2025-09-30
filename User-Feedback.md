@@ -197,6 +197,11 @@ One User said that the constant popups for each page loading became annoying
 <img width="1914" height="477" alt="image" src="https://github.com/user-attachments/assets/13c16b60-b9b4-47cd-bb36-76fcbc452a98" />
 We removed them
 
+Many users asked for some kind of explanation about how to use the app
+
+![WhatsApp Image 2025-09-30 at 01 26 01](https://github.com/user-attachments/assets/63272e19-d7c0-47ff-bead-5f9969a678ba)
+
+
 **Stakeholder: Proof of feedback implementation**
 
 After hearing from the Stakeholder that he would prefer for all quests added using ThriftFinders API, to be checked for whether or not they are on campus. We implemented this change.
