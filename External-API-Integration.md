@@ -45,7 +45,8 @@ Meeting with both teams held on Aug 27 at 8PM
 The integration is now fully functional and supports real-time thrift store quests within our platform.  
 
 <img  alt="image" src="https://github.com/user-attachments/assets/e3487798-94fd-487b-8a51-8dab60a2791c" />
-- With custom Badge
+
+- With a custom Badge
 <img alt="image" src="https://github.com/user-attachments/assets/e9cc5004-bf5c-4597-908e-5aed5be1f2bb" />
 
 
