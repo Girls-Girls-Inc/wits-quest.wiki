@@ -44,5 +44,5 @@ Our `jest.config.js` includes a `transform` entry (for example: `transform: { "^
 * We use **Codecov** for coverage reporting. A Codecov badge with our live testing percentage is also embedded on our `README.md`. Codecov integrates directly with our DevOps, automatically generating detailed coverage reports on each pull request. It helps us identify untested areas of the codebase, and ensure quality is maintained before merging changes.
 CI runs Jest with `--coverage`, collects `coverage/lcov.info` and uploads it to Codecov; we also enforce coverage thresholds in CI so merges don’t reduce coverage (project-recommended targets vs. CI minimums can be configured there).
 
-* For React components, we also use React Testing Library with Jest, which emphasizes testing through user interactions and accessibility queries rather than implementation details.
+* For React components, we also use **React Testing Library** with Jest, which emphasizes testing through user interactions and accessibility queries rather than implementation details.
 We use `@testing-library/jest-dom` matchers and `userEvent` for realistic interactions, preferring semantic queries like `getByRole` / `getByLabelText` to keep tests resilient to refactors.
