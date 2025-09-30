@@ -471,6 +471,15 @@ We met with our stakeholder during every weekly SDP lab
 
 <img width="1246" height="537" alt="image" src="https://github.com/user-attachments/assets/eaf402d9-603c-4a48-b8ec-d5d73833ef25" />
 
+#### Minutes
+Attendees: Clare, JD, Lily, Lebohang
+
+Sick: Kayisha, Sephora
+
+- Make external API only keep locations in Wits
+- He really like the new Admin Dashboard + Sessions +  Private Leaderboard
+- Makes quizzes/riddles instead of QR codes
+- Further improvements for group report: QR codes and AI vision
 
 
 
