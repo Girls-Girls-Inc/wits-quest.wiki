@@ -19,11 +19,11 @@ The flexible Scrum Methodology will still employ Sprint planning, Sprint Review,
 * Sprint Retrospective: We will continue to employ the Sprint Retrospective as we found it allowed us to discuss any frustrations or issues that team members encountered throughout the Sprint.
 
 ## Sprint 1
-[Sprint 1 Docs](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Project-Management-Methodology:-Sprint-1)
+[Sprint 1](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Project-Management-Methodology:-Sprint-1)
 
 ## Sprint 2
+[Sprint 2](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Project-Management-Methodology:-Sprint-2)
 
 ## Sprint 3
-
 [Sprint 3](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Project-Management-Methodology:-Sprint-3)
 
