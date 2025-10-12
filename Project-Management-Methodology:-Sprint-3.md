@@ -207,3 +207,9 @@ Sick: Kayisha, Sephora
 - He really like the new Admin Dashboard + Sessions +  Private Leaderboard
 - Makes quizzes/riddles instead of QR codes
 - Further improvements for group report: QR codes and AI vision
+
+### Sprint Retrospective Minutes
+
+- Testing consistently everyday kept the coverage high
+- We moved the project management tiles actively
+- Commit early and no commits after
