@@ -1,6 +1,3 @@
-Got it! Here’s your **WitsQuest User Guide** converted into **fun, clean GitHub Wiki Markdown** style, matching the structure you provided for the API docs:
-
----
 
 # WitsQuest User Guide 🎮
 
@@ -19,7 +16,6 @@ Got it! Here’s your **WitsQuest User Guide** converted into **fun, clean GitHu
 1. Navigate to the **Quests page** using the navigation bar.
 2. Browse the available quests.
 3. To view more details about a quest, click **“View Details”**. This will show:
-
    * The **badge** you can earn 🏅
    * The **location** of the quest 📍
    * A **map** showing the quest area
