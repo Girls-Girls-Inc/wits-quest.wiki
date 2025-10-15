@@ -4,7 +4,7 @@
 
 * We chose React because it enables the efficient creation of dynamic and reusable UI components, simplifying the development process. With its component-based architecture, React allows us to build a maintainable and scalable Web app. We also have prior experience with React, making it a practical choice.
 
-*We selected Vanilla CSS after working extensively with Tailwind; using pure CSS proved leaner and more flexible for our workflow. It allows full creative control over layout, responsiveness, and animation without being constrained by prebuilt components or design systems. This flexibility lets us craft unique interfaces while keeping dependencies minimal and performance high. By organizing our CSS into modular, reusable styles and variables, we had visual consistency across our app. Additionally, Vanilla CSS integrates seamlessly with React, making it easy to manage component-specific styling and quickly iterate on design changes.
+* We selected Vanilla CSS after working extensively with Tailwind; using pure CSS proved leaner and more flexible for our workflow. It allows full creative control over layout, responsiveness, and animation without being constrained by prebuilt components or design systems. This flexibility lets us craft unique interfaces while keeping dependencies minimal and performance high. By organizing our CSS into modular, reusable styles and variables, we had visual consistency across our app. Additionally, Vanilla CSS integrates seamlessly with React, making it easy to manage component-specific styling and quickly iterate on design changes.
 
 
 ## **Backend:** Node.js, Express.js
