@@ -138,19 +138,21 @@ Headers: Requires Authorization: Bearer <your-access-token>
 
 Query params:
 
-defaultRadius (optional): Default radius in meters for each location (default 50)
+* defaultRadius (optional): Default radius in meters for each location (default 50)
 
-createQuests (optional): Boolean, whether to create quests for imported locations (default true)
+* createQuests (optional): Boolean, whether to create quests for imported locations (default true)
 
-dryRun (optional): Boolean, if true, returns preview without modifying data (default false)
+* dryRun (optional): Boolean, if true, returns preview without modifying data (default false)
 
-syncIfStale (optional): Boolean, only sync if last sync is older than TTL (5 mins default, default true)
+* syncIfStale (optional): Boolean, only sync if last sync is older than TTL (5 mins default, default true)
 
-Behavior: Fetches thrift stores from the external Muscle Mommies API, filters to those within the Wits Campus radius for safety, deduplicates existing locations, inserts new locations, and optionally generates quests linked to those locations.
+* Behavior: Fetches thrift stores from the external Muscle Mommies API, filters to those within the Wits Campus radius for safety, deduplicates existing locations, inserts new locations, and optionally generates quests linked to those locations.
 
-Returns: JSON summary of processed stores, newly created locations, quests created, and timestamp of last sync.
+* Returns: JSON summary of processed stores, newly created locations, quests created, and timestamp of last sync.
 
 This synchronization endpoint is designed to be triggered on each quests page load to ensure up-to-date thrift store data is always available for users.
+
+---
 
 ### Leaderboard
 
