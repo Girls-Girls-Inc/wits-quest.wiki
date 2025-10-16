@@ -40,6 +40,9 @@ Meeting with both teams held on Aug 27 at 8PM
 - Debugging session held jointly with their team to resolve integration issues.  
 ![WhatsApp Image 2025-09-29 at 21 53 18_e96c54b9](https://github.com/user-attachments/assets/3e1a73a4-ff91-430d-8a36-6f01ef93c13a)
 
+# Sept 29
+- On **29 September**, Girls’ Girls made the call, following advice from the stakeholder, to ensure the Muscle Mommies API only fetches stores on Wits Campus. We did this to ensure the safety of our users, as we cannot be sure of the safety of areas around campus. We also ensured that the API is called everytime the quests page is loaded, in case of new stores opening on campus.
+
 ## Our Implementation  
 - On **20 September**, Girls’ Girls successfully integrated the **Muscle Mommies Thrift Stores API** into the **Wits Campus Quest Site**.  
 The integration is now fully functional and supports real-time thrift store quests within our platform.  
@@ -48,9 +51,6 @@ The integration is now fully functional and supports real-time thrift store ques
 
 - With a custom Badge
 <img alt="image" src="https://github.com/user-attachments/assets/e9cc5004-bf5c-4597-908e-5aed5be1f2bb" />
-
-# Sept 29
-- On **29 September**, Girls’ Girls made the call, following advice from the stakeholder, to ensure the Muscle Mommies API only fetches stores on Wits Campus. We did this to ensure the safety of our users, as we cannot be sure of the safety of areas around campus. We also ensured that the API is called everytime the quests page is loaded, in case of new stores opening on campus.
 
 ## Their Implementation
 ![WhatsApp Image 2025-09-30 at 14 50 05_5c83017e](https://github.com/user-attachments/assets/ad3447c4-295d-4a64-bdfd-7aeb63ed63e9)
