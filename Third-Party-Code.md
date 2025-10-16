@@ -1,7 +1,7 @@
 # Third Party Documentation
 
 ### Supabase Documentation
-We made extensive use of the Supabase Documentation to set up our Database tables. We used it for setting up Security [policies](https://supabase.com/docs/guides/database/postgres/row-level-security) on our tables as well. The Documentation is well written and made it a lot easier to ensure that we could secure tables in the database with Row Level Security.
+We made extensive use of the [Supabase Documentation](https://supabase.com/docs) to set up our Database tables. We used it for setting up Security [policies](https://supabase.com/docs/guides/database/postgres/row-level-security) on our tables as well. The Documentation is well written and made it a lot easier to ensure that we could secure tables in the database with Row Level Security.
 
 ### Google Maps Documentation
 
