@@ -129,28 +129,25 @@ Authorization: Bearer <your-access-token>
 ---
 
 ### Thrift Store Locations Sync
-To support real-time thrift store quest creation from the Muscle Mommies integration:
-
 Import thrift stores to database and optionally create quests
 POST /locations/import-thrift-to-db
+Requires authentication (Authorization: Bearer <your-access-token>).
 
-Headers: Requires Authorization: Bearer <your-access-token>
+Query Params:
 
-Query params:
+* defaultRadius (optional, number): Default radius in meters for each location (default: 50)
 
-* defaultRadius (optional): Default radius in meters for each location (default 50)
+* createQuests (optional, boolean): Whether to create quests for imported locations (default: true)
 
-* createQuests (optional): Boolean, whether to create quests for imported locations (default true)
+* dryRun (optional, boolean): If true, returns a preview without modifying data (default: false)
 
-* dryRun (optional): Boolean, if true, returns preview without modifying data (default false)
+* syncIfStale (optional, boolean): Only sync if last sync is older than TTL (default: true; TTL = 5 minutes)
 
-* syncIfStale (optional): Boolean, only sync if last sync is older than TTL (5 mins default, default true)
+Description:
+Fetches thrift stores from the external Muscle Mommies API, filters to those within the Wits Campus radius for user safety, deduplicates existing locations, inserts new locations, and optionally creates linked quests.
 
-* Behavior: Fetches thrift stores from the external Muscle Mommies API, filters to those within the Wits Campus radius for safety, deduplicates existing locations, inserts new locations, and optionally generates quests linked to those locations.
-
-* Returns: JSON summary of processed stores, newly created locations, quests created, and timestamp of last sync.
-
-This synchronization endpoint is designed to be triggered on each quests page load to ensure up-to-date thrift store data is always available for users.
+Response:
+Returns a JSON summary including number of processed stores, newly created locations, quests created, and timestamp of last sync.
 
 ---
 
