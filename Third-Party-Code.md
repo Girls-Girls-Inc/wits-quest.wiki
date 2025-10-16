@@ -12,8 +12,8 @@ We relied on the [Google Maps JavaScript API documentation](https://developers.g
 ### Stack Overflow
 We used Stack Overflow to troubleshoot specific Jest errors and validate fixes before merging.
 
-
-## npm Packages
+***
+# npm Packages
 
 ### Runtime dependencies
 
@@ -52,7 +52,7 @@ We used Stack Overflow to troubleshoot specific Jest errors and validate fixes b
 | supertest  | ^7.1.4 | HTTP assertions for testing Express APIs. |
 
 ***
-## ChatGPT/Claude/LLMs
+# ChatGPT/Claude/LLMs
 
 ### Controllers for APIs
 We used GPT to help draft the initial controller template for our APIs. Its output was treated strictly as a starting point: every line was reviewed, adapted to our architecture, and verified with tests before inclusion. The prompt we used was also based on the controllers previously written in a different [project.](https://github.com/Girls-Girls-Inc/const-arch-app/tree/master/backend/controllers) We found the template useful to make sure that the controllers were consistent as well as functional.
