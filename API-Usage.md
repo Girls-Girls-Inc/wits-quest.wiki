@@ -129,8 +129,12 @@ Authorization: Bearer <your-access-token>
 ---
 
 ### Thrift Store Locations Sync
+
+
 Import thrift stores to database and optionally create quests
-POST /locations/import-thrift-to-db
+
+`POST /locations/import-thrift-to-db`
+
 Requires authentication (Authorization: Bearer <your-access-token>).
 
 Query Params:
