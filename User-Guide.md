@@ -36,7 +36,7 @@
 4. The map shows:
    * **Your current location** (blue marker)
    * **Quest location** (red pin)
-   * **Completion area** (black circle around the target location)
+   * **Completion area** (blue circle around the target location)
 5. If you are **outside the completion radius**, the **“Check-in & Complete”** button will be greyed out.
 6. Once you enter the radius, the button becomes clickable. ✨
 7. If you move the map too far away, click **“Center on Me”** to recenter on your location.
