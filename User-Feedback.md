@@ -110,24 +110,15 @@ We moved the radius text on the maps page to the bottom as per request.
 ## Summary (19 testers so far) - Sprint 3 
 
 Highlights
-
-Design, fonts, animations, and colour scheme continue to receive strong praise.
-
-Testers enjoyed the concept and found the interface appealing once understood.
-
-Core flows (quests, map, leaderboard, dashboard) work, but onboarding, mobile responsiveness, and state-sync issues surfaced.
-
-Key Issues by Area
-
 Auth / Sign-Up
 
 Strong request for a Logout button.
 
 Navigation & Mobile
 
-On 360×800, app is “extremely difficult to use”; UI elements misaligned and narrow (esp. profile edit form).
+On 360×800, app is “extremely difficult to use”; UI elements misaligned and narrow (especially profile edit form).
 
-On larger screens, nav icons (esp. Map) disappear off-screen.
+On larger screens, nav icons (especially Map) disappear off-screen.
 
 Quests creation page options not centrally aligned.
 
@@ -141,7 +132,7 @@ Leaderboard
 
 Scores not updating correctly.
 
-Refresh mechanism inconsistent (users request auto-refresh rather than manual).
+Refresh mechanism inconsistent; users request auto-refresh rather than manual.
 
 Admin / Dashboard / Map
 
@@ -157,7 +148,7 @@ Home Page & Onboarding
 
 Users confused on first visit; request for:
 
-Clear value statement (“Find cool collectibles on campus and challenge your friends”).
+Clear value statement: “Find cool collectibles on campus and challenge your friends”.
 
 Step-by-step guide / onboarding tour with “Got it / Skip” options.
 
