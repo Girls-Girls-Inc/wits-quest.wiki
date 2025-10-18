@@ -11,7 +11,7 @@
 
 ---
 
-## Adding Quests 🗺️
+## Adding Quests to your Dashboard 🗺️
 
 1. Navigate to the **Quests page** using the navigation bar.
 2. Browse the available quests.
@@ -26,7 +26,7 @@
 
 ---
 
-## Starting Quests 🚀
+## Playing Quests 🚀
 
 1. Navigate to the **Home page** using the navigation bar.
 2. Click the **“View”** button next to the quest you want to start under Ongoing Quests.
