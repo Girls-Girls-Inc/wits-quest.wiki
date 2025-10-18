@@ -27,3 +27,6 @@ The flexible Scrum Methodology will still employ Sprint planning, Sprint Review,
 ## Sprint 3
 [Sprint 3](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Project-Management-Methodology:-Sprint-3)
 
+## Sprint 4 
+[Sprint 4](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Project-Management-Methodology:-Sprint-4)
+
