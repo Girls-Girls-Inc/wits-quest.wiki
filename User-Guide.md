@@ -33,7 +33,6 @@
 3. The **Quest Details page** will appear, showing:
    * **Points** you can earn 💰
    * **Location name** 🏠
-   * **Straight-line distance** to the target location 🚶‍♂️
 4. The map shows:
    * **Your current location** (blue marker)
    * **Quest location** (red pin)
