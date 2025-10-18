@@ -63,6 +63,47 @@ The Wits Quest database is designed to support a **quest-based gamification syst
 
 - Operational resilience: Temporal fields (createdAt, earnedAt, completedAt, leaderboard period fields) preserve historical truth even if rules change.
 
+## Database Normalization and Best Practices
+
+The Wits Quest database was designed according to **relational database normalization principles** to ensure data integrity, reduce redundancy, and support efficient queries across all gameplay and administrative modules.
+
+### Normalization
+
+The schema follows **Third Normal Form (3NF)**, with each table representing a distinct entity or relationship:
+
+- **Core entities** such as `users`, `quests`, `collectibles`, and `locations` store independent data with unique primary keys.  
+- **Linking tables** like `userQuests`, `userHunts`, and `userInventory` establish many-to-many relationships between core entities without duplicating data.  
+- **Reference integrity** is maintained through explicit foreign key constraints (e.g., `quests.collectibleId → collectibles.id`), ensuring consistent data joins and clean deletion cascades.
+
+This design minimizes data duplication and simplifies maintenance — for example, collectible details are stored once in `collectibles` and referenced wherever needed, rather than repeated across quests or inventories.
+
+### Design Best Practices
+
+The schema adheres to several key **PostgreSQL and Supabase best practices**:
+
+- **Referential Integrity:**  
+  Every relationship uses foreign key constraints to enforce valid references between tables.  
+  This prevents orphaned records and ensures data consistency throughout the system.
+
+- **Separation of Concerns:**  
+  Authentication data is managed by Supabase’s `auth.users` table, while extended user information (e.g., moderator status) resides in `userData`.  
+  This protects vendor-managed schemas and simplifies future migrations or upgrades.
+
+- **Indexing and Query Performance:**  
+  Primary keys are defined for all tables, with indexes added on high-frequency search fields (e.g., `userId`, `questId`, `collectibleId`).  
+  Read-heavy tables such as `leaderboard` and `collectibles` are optimized for fast queries, while write-heavy tables like `userInventory` use append-only patterns to preserve event history.
+
+- **Scalability and Extensibility:**  
+  The schema is modular, allowing new entities (e.g., badges, events, or item rarity tiers) to be added without major redesign.  
+  Each entity uses timestamp fields (`createdAt`, `completedAt`, `earnedAt`) to maintain temporal accuracy for future analytics and auditing.
+
+- **Geospatial Readiness:**  
+  The `locations` table is isolated to handle all coordinates and radius data, allowing future integration with PostGIS for campus-wide mapping and spatial queries.
+
+- **Security and Access Control:**  
+  Row Level Security (RLS) policies restrict access to user-owned data.  
+  For example, players can view only their own quest progress or collectibles, while moderators have controlled access to administrative tables such as `leaderboards` and `locations`.
+
 ## Data Dictionary: Table Definitions
 
 ### Table: `collectibles`
