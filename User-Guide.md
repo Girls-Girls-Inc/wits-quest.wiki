@@ -4,8 +4,8 @@ Welcome to **WitsQuest** — a location-based campus adventure game where you co
 
 To help players and administrators navigate the system, separate documentation is available on Notion:
 
-- [User Guide (Full Version)](https://www.notion.so)
-- [Admin Guide](https://www.notion.so)
+- [User Guide (Full Version)](https://pattern-zircon-799.notion.site/WitsQuest-User-Guide-290fdf0881da803b8754c702078ae9e4?source=copy_link)
+- [Admin Guide (Full Version)](https://pattern-zircon-799.notion.site/WitsQuest-Admin-Guide-290fdf0881da80ae9e9cf3dcad96b71c?source=copy_link)
 
 This wiki page provides a **quick-start version** of the main user features.
 
