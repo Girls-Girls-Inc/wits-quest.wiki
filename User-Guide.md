@@ -1,58 +1,108 @@
+# WitsQuest User Guide
 
-# WitsQuest User Guide 🎮
+Welcome to **WitsQuest** — a location-based campus adventure game where you complete quests, earn badges, and climb the leaderboard.  
+
+To help players and administrators navigate the system, separate documentation is available on Notion:
+
+- [User Guide (Full Version)](https://www.notion.so)
+- [Admin Guide](https://www.notion.so)
+
+This wiki page provides a **quick-start version** of the main user features.
 
 ---
 
 ## Getting Started
 
-1. **Sign up or log in** using your email & password, or alternatively continue with **Google**.
-2. After logging in, you will be directed to the **Home page**, which contains your **dashboard**.
-3. At first, your dashboard will have **no quests, badges, or hunts** — but that’s about to change! 🌟
+1. **Sign up** or **log in** using your email and password, or continue with Google.  
+2. After logging in, you’ll be directed to the **Home** page, which displays your **dashboard**.  
+3. Initially, your dashboard will have no quests, badges, or hunts — but that will change as you start exploring.
 
 ---
 
-## Adding Quests to your Dashboard 🗺️
+## Adding Quests to Your Dashboard
 
-1. Navigate to the **Quests page** using the navigation bar.
-2. Browse the available quests.
-3. To view more details about a quest, click **“View Details”**. This will show:
-   * The **badge** you can earn 🏅
-   * The **location** of the quest 📍
-   * A **map** showing the quest area
-4. Click **“Add to My Quests”** to add it to your Ongoing Quests.
-5. Alternatively, click **“Map”** on the Quests page to see all **nearby location quests**.
-6. Click any **location pin** on the map to open a popup containing quest details.
-7. From the popup, click **“Add to My Quests”** to add it to your Ongoing Quests.
-
----
-
-## Playing Quests 🚀
-
-1. Navigate to the **Home page** using the navigation bar.
-2. Click the **“View”** button next to the quest you want to start under Ongoing Quests.
-3. The **Quest Details page** will appear, showing:
-   * **Points** you can earn 💰
-   * **Location name** 🏠
-4. The map shows:
-   * **Your current location** (blue marker)
-   * **Quest location** (red pin)
-   * **Completion area** (blue circle around the target location)
-5. If you are **outside the completion radius**, the **“Check-in & Complete”** button will be greyed out.
-6. Once you enter the radius, the button becomes clickable. ✨
-7. If you move the map too far away, click **“Center on Me”** to recenter on your location.
-8. Some quests include a **quiz** that must be answered correctly to complete the quest. The quiz appears above the map.
-9. When you are within the correct radius and have answered the quiz correctly, click **“Check-in & Complete”**.
-10. Upon successful completion:
-    * Points will be added to your total ✅
-    * The badge will be added to your inventory 🏅
-11. You can view your **completed quests, badges, and points** anytime on your **Home page**.
+1. Navigate to the **Quests** page using the navigation bar.  
+2. Browse through the available quests.  
+3. Click **View Details** to see:
+   - The badge you can earn  
+   - The quest location  
+   - A map showing the quest area  
+4. Click **Add to My Quests** to include it on your dashboard.  
+5. Alternatively, select **Map** on the Quests page to view all nearby location quests.  
+6. Click any map pin to open a popup with quest details.  
+7. From the popup, click **Add to My Quests** to save it.
 
 ---
 
-## Pro Tips ✨
+## Playing Quests
 
-* Keep an eye on the map — your adventure depends on it! 🧭
-* Quests with quizzes give **bonus points**, so make sure you answer correctly.
-* Completing multiple quests unlocks **more badges** and surprises! 🎉
+1. Go to the **Home** page using the navigation bar.  
+2. Under **Ongoing Quests**, click **View** next to the quest you want to start.  
+
+### Quest Details
+
+The Quest Details page displays:  
+- The number of points you can earn  
+- The location name  
+- A live map showing:
+  - Your location (blue marker)  
+  - The quest target (red pin)  
+  - The completion area (blue circle)  
+
+If you are outside the quest radius, the **Check-in & Complete** button is disabled.  
+Once inside the radius, the button activates — click it to complete the quest.  
+
+If you move the map too far, press **Center on Me** to refocus.  
+
+Some quests require answering a quiz question correctly to complete.  
+When you’re in range and answer correctly, click **Check-in & Complete** to finish.
+
+### On Completion
+
+- Points are added to your total.  
+- You unlock a new badge.  
+- You can return to the **Home** page anytime to view completed quests and earned badges.
 
 ---
+
+## Hunts
+
+**Hunts** are timed, surprise challenges that appear during certain quests.  
+
+1. When a hunt starts, you’ll receive a notification.  
+2. Click **View** to open the hunt.  
+3. Answer the question correctly within the time limit to earn points and a special badge.  
+
+---
+
+## Private Leaderboards
+
+1. Go to the **Leaderboard** page.  
+2. Change the dropdown from **Public** to **Private**.
+
+### Creating a New Private Leaderboard
+
+1. Click **Create**.  
+2. Enter a name for your new leaderboard.  
+3. Click **Create** again.  
+   - A new leaderboard will appear with only you as the initial player.  
+4. Click **Show Code**, then **Copy** to get your leaderboard’s unique code.  
+5. Share this code with friends so they can join.  
+6. Once they join, their points will appear automatically.  
+7. Click **Back** to return to your leaderboard list.
+
+### Joining an Existing Private Leaderboard
+
+1. Click **Join**.  
+2. Enter the code shared by a friend.  
+3. Click **Join** again to confirm.  
+4. You are now part of that leaderboard.
+
+---
+
+## Pro Tips
+
+- Use the map often — it’s your best guide.  
+- Quests with quizzes offer bonus points.  
+- Completing more quests unlocks new badges and rewards.  
+- Create or join private leaderboards for friendly competition.
