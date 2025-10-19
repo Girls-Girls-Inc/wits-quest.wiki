@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-- [[User Guide](https://claude.ai/chat/fbf07dad-9667-4a50-9e78-d4a03981242e#user-guide)](#user-guide)
-- [[Admin Guide](https://claude.ai/chat/fbf07dad-9667-4a50-9e78-d4a03981242e#admin-guide)](#admin-guide)
+- [[Full User Guide](https://pattern-zircon-799.notion.site/WitsQuest-User-Guide-290fdf0881da803b8754c702078ae9e4?source=copy_link)](#user-guide)
+- [[Full Admin Guide](https://pattern-zircon-799.notion.site/WitsQuest-Admin-Guide-290fdf0881da80ae9e9cf3dcad96b71c?source=copy_link)](#admin-guide)
 
 ---
 
