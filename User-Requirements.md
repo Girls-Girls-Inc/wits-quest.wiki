@@ -23,3 +23,29 @@
 |  | As a moderator, I can report or block users and check flagged activity in the database. |
 |  | As a moderator, I can promote a regular user to moderator. |
 | **Backend APIs** | As a developer, I can use APIs to CRUD quests, collectibles, leaderboards, and location verifications. |
+
+
+### Dropped Features and Rationale
+
+The following features from the original requirements were removed or simplified during development to align with project scope, time constraints, and relevance to the core gameplay experience.
+
+- **Account Archiving**  
+  Removed as it is not a standard feature in typical gamified campus applications and offered little gameplay or user value.  
+
+- **Friends, Chat, and Viewing Other Profiles**  
+  Excluded due to high implementation complexity and limited time. Social features were deprioritized in favor of core quest and leaderboard systems.  
+
+- **Quest Hints or Tips**  
+  Dropped to maintain challenge and engagement. Providing hints reduced the difficulty and sense of achievement.  
+
+- **Quest Ratings (Easy, Medium, Hard, etc.)**  
+  Removed due to time constraints and limited impact on gameplay functionality.  
+
+- **User Reporting System**  
+  Not implemented separately because moderation can be handled directly through Supabase by administrators and developers.  
+
+- **User Progress Tracking Dashboard (for admins)**  
+  Deferred since implementing full tracking and analytics would exceed the current scope.  
+
+- **Treasure Hunt Structure Change**  
+  Simplified from multi-stage clue chains to single, time-limited hidden quests, making the system easier to manage and more aligned with event-based gameplay.
