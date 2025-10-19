@@ -1,6 +1,9 @@
-# WitsQuest Documentation
 
-## Table of Contents
+# WitsQuest Help & Documentation
+
+This page provides instructions on how to use the WitsQuest site.  
+
+To avoid overwhelming users with too much documentation, detailed guides are hosted on **Notion**. Users can access these guides via links located at the **bottom of the Help section** in the application.
 
 - [[Full User Guide](https://pattern-zircon-799.notion.site/WitsQuest-User-Guide-290fdf0881da803b8754c702078ae9e4?source=copy_link)](#user-guide)
 - [[Full Admin Guide](https://pattern-zircon-799.notion.site/WitsQuest-Admin-Guide-290fdf0881da80ae9e9cf3dcad96b71c?source=copy_link)](#admin-guide)
