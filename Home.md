@@ -31,3 +31,5 @@ A location-based game featuring quests centred on landmarks at the Wits Universi
 * [Security Audit: npm‐debug](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Security-Audit:-npm%E2%80%90debug)
 
 * [Security Audit: tinycolor](https://github.com/Girls-Girls-Inc/wits-quest/wiki/Security-Audit:-tinycolor)
+
+* [User Guide](https://github.com/Girls-Girls-Inc/wits-quest/wiki/User-Guide)
